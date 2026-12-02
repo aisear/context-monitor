@@ -66,7 +66,7 @@ In the following, the report will first take a bird's eye view and look at diffe
 
 ## Switzerland maintains its position on top
 
-${colorLegend("CHE")} remains at the top of the two most prominent innovation rankings. The leading countries in both the Global Innovation Index (GII) and the European Innovation Scoreboard (EIS) have changed little. Only ${colorLegend("SWE")}, ${colorLegend("KOR")} and ${colorLegend("CHN")} have made significant gains. ${colorLegend("CHN")} has entered the GII's top ten for the first time and sits just outside it in the EIS.
+${colorLegend("CHE")} remains at the top of the two most prominent innovation rankings. The leading countries in both the Global Innovation Index (GII) and the European Innovation Scoreboard (EIS) have remained largely unchanged. Only ${colorLegend("KOR")} and ${colorLegend("CHN")} have made significant gains. ${colorLegend("CHN")} has entered the GII's top ten.
 
 ```js
 display(
@@ -85,7 +85,7 @@ display(
 <div class="note" label="FAQ">
   <details>
   <summary>Why are the Swiss S&T clusters not top-ranked?</summary>
-  <p>Here, only Zurich region (rank 40, +10 compared to 2024) ranks among the <a href="https://www.wipo.int/en/web/global-innovation-index/2025/innovation-clusters">top 100 Science & Technology-Clusters</a>, behind among others London (8), Paris (12), Munich (27) and Berlin (30). Basel region has dropped out of the top 100 (compared to its rank 96 in 2024). 
+  <p>Here, only Zurich region (rank 40, unchanged compared to 2025) ranks among the <a href="https://www.wipo.int/en/web/global-innovation-index/2025/innovation-clusters">top 100 Science & Technology-Clusters</a>, behind among others London (8), Paris (11), Munich (28) and Berlin (31). Basel region has dropped out of the top 100 in 2024. 
   
   The reason why Switzerland appears nonetheless at the top of the rankings as a country is twofold: 
   1. The S&T-Clusters are – unlike the countries – not compared relative to their size, but in absolute terms. Consequently, bigger clusters have an advantage.
@@ -99,7 +99,7 @@ display(
 ${colorLegend("CHE")} has slipped slightly in the latest European Innovation Scoreboard (EIS). ${colorLegend("SWE")}, ${colorLegend("KOR")} and ${colorLegend("DNK")} have gained ground and narrowed the gap. This is partly due to changes in the index's methodology. The EIS now includes, for example, measures of supply-chain vulnerability, which penalises Switzerland: its complex products depend on high-tech imports from outside the EU.
 
 ```js
-display(arrow_eis(df_eis_filtered, "2021", "2026", false));
+display(arrow_eis(df_eis_filtered, "2025", "2026", false));
 ```
 
 <a href="./images/eis-progress-arrow-live.png" download="eis-progress-arrow.png">⤓ Download image</a>
@@ -107,7 +107,7 @@ display(arrow_eis(df_eis_filtered, "2021", "2026", false));
 The Global Innovation Index, which uses a broader set of indicators, shows no such convergence and no decline in Swiss innovative power.
 
 ```js
-display(arrow_eis(df_gii_filtered, "2021", "2026", true));
+display(arrow_eis(df_gii_filtered, "2025", "2026", true));
 ```
 
 <a href="./images/gii-progress-arrow-live.png" download="gii-progress-arrow.png">⤓ Download image</a>
