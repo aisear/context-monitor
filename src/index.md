@@ -94,12 +94,12 @@ display(
 
 ## However, followers may be catching up
 
-### Comparison of the score evolution for GII and EIS 2021–2025
+### Comparison of the score evolution for GII and EIS 2021–2026
 
 ${colorLegend("CHE")} has slipped slightly in the latest European Innovation Scoreboard (EIS). ${colorLegend("SWE")}, ${colorLegend("KOR")} and ${colorLegend("DNK")} have gained ground and narrowed the gap. This is partly due to changes in the index's methodology. The EIS now includes, for example, measures of supply-chain vulnerability, which penalises Switzerland: its complex products depend on high-tech imports from outside the EU.
 
 ```js
-display(arrow_eis(df_eis_filtered, "2025", "2026", false));
+display(arrow_eis(df_eis_filtered, "2021", "2026", false));
 ```
 
 <a href="./images/eis-progress-arrow-live.png" download="eis-progress-arrow.png">⤓ Download image</a>
@@ -107,7 +107,7 @@ display(arrow_eis(df_eis_filtered, "2025", "2026", false));
 The Global Innovation Index, which uses a broader set of indicators, shows no such convergence and no decline in Swiss innovative power.
 
 ```js
-display(arrow_eis(df_gii_filtered, "2025", "2026", true));
+display(arrow_eis(df_gii_filtered, "2021", "2026", true));
 ```
 
 <a href="./images/gii-progress-arrow-live.png" download="gii-progress-arrow.png">⤓ Download image</a>
@@ -118,30 +118,30 @@ Both indices highlight similar strengths: exceptional scientific output and exce
 
 The weaknesses are more varied, from limited government support to low foreign direct investment and trade impacts. One very notable difference: high-tech imports. The EIS treats them as a vulnerability, signalling dependence on critical supplies. The GII sees them positively, as a sign of economic complexity and ability to absorb foreign knowledge. Both views have their raison d'être. Which matters more depends on how open the global economy remains.
 
-|                | European Innovation Scoreboard (2025)                                                                                                                    | Global Innovation Index (2025)                                                 |
+|                | European Innovation Scoreboard (2026)                                                                                                                    | Global Innovation Index (2026)                                                 |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| **Strengths**  | [Public-private co-publications](d_ktt#public-private-co-publications)<br>_Innovation linkages_                                                          | University–industry R&D collaboration<br>_Innovation linkages_                 |
-|                | International scientific co-publications<br>_Attractive research systems_                                                                                | Patents by origin/bn PPP$ GDP<br>_Knowledge creation_                          |
-|                | Foreign doctorate students as a share of all doct. stud.<br>_Attractive research systems_                                                                | Production and export complexity<br>_Knowledge diffusion_                      |
+| **Strengths**  | [Public-private co-publications](d_ktt#public-private-co-publications)<br>_Innovation linkages_                                                          | Intellectual property payments, % total trade<br>_Knowledge absorption_        |
+|                | International scientific co-publications<br>_Attractive research systems_                                                                                | PCT patents by inventor origin/bn PPP$ GDP<br>_Knowledge creation_             |
+|                | Foreign doctorate students as a share of all doct. stud.<br>_Attractive research systems_                                                                | High-tech manufacturing, %<br>_Knowledge impact_                               |
 | **Weaknesses** | [Direct & indirect government support of business R&D](a_rnd#business-expenditure-on-r-and-d-berd-financed-by-government)<br>_Finance and support_       | FDI net inflows, % GDP<br>_Knowledge absorption_                               |
-|                | High-tech imports from outside the EU<br>_Trade impacts_                                                                                                 | ICT use<br>_ICT_                                                               |
-|                | [Exports of medium and high-tech products](e_snd#exports-of-medium-and-high-technology-products-as-a-share-of-total-products-exports)<br>_Trade impacts_ | Domestic industry diversification<br>_Trade, diversification and market scale_ |
+|                | High-tech imports from outside the EU<br>_Trade impacts_                                                                                                 | High-tech imports, % total trade<br>_Knowledge absorption_                     |
+|                | [Exports of medium and high-tech products](e_snd#exports-of-medium-and-high-technology-products-as-a-share-of-total-products-exports)<br>_Trade impacts_ | Labor productivity growth, %<br>_Knowledge impact_                             |
 
 <details>
 <summary><small>Additional info: Strong increases an decreases</small></summary>
 
-|                           | European Innovation Scoreboard (2018–25)                                                                                                                                             | Global Innovation Index (2021–25)                                                  |
+|                           | European Innovation Scoreboard (2019–26)                                                                                                                                             | Global Innovation Index (2021–25)                                                  |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
-| **↗ Strong<br>increases** | [Venture capital expenditures](b_ens#venture-capital-investments-in-of-gdp-2017-2025)<br>_Finance and support_                                                                       | Applied tariff rate, weighted avg., %<br>_Trade, diversification and market scale_ |
-|                           | [Sales of new-to-market and new-to-firm innovations](c_inno#sales-of-new-to-market-and-new-to-enterprise-innovations-as-a-percentage-of-turnover) <br>_Sales and employment impacts_ | High-tech imports, % total trade<br>_Knowledge absorption_                         |
+| **↗ Strong<br>increases** | High-speed internet access<br>_Digitalisation_                                                                                                                                       | Applied tariff rate, weighted avg., %<br>_Trade, diversification and market scale_ |
+|                           | [Sales of new-to-market and new-to-firm innovations](c_inno#sales-of-new-to-market-and-new-to-enterprise-innovations-as-a-percentage-of-turnover) <br>_Sales and employment impacts_ | Gross capital formation, % GDP<br>_General infrastructure_                         |
 |                           | Population involved in lifelong learning<br>_Human resources_                                                                                                                        | Industrial designs by origin/bn $ GDP<br>_Intangible assets_                       |
-| **↘ Strong<br>decreases** | SMEs introducing business process innovations<br>_Innovators_                                                                                                                        | FDI net inflows, % GDP<br>_Knowledge absorption_                                   |
+| **↘ Strong<br>decreases** | Exports of medium and high-tech products<br>_Trade impacts_                                                                                                                        | FDI net inflows, % GDP<br>_Knowledge absorption_                                   |
 |                           | Design applications<br>_Intellectual assets_                                                                                                                                         | ICT services imports, % total trade<br>_Knowledge absorption_                      |
-|                           | Employment in innovative enterprises<br>_Sales and employment impacts_                                                                                                               | Labor productivity growth, %<br>_Knowledge impact_                                 |
+|                           | Employment in innovative enterprises<br>_Sales and employment impacts_                                                                                                               | ICT use<br>_Information and communication technologies (ICTs)_                     |
 
 </details>
 
-## Switzerland is one of the most competitive countries
+## Switzerland is still among the most competitive countries, but no longer on top
 
 ${colorLegend("CHE")} also ranks highly in broader measures of competitiveness. It has climbed on top of IMD's rankings for both overall and digital competitiveness.
 
