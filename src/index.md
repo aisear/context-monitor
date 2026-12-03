@@ -149,7 +149,7 @@ ${colorLegend("CHE")} also ranks highly in broader measures of competitiveness. 
 display(
   plot_rank_bump(
     df_ranking,
-    ["WCR", "WDCR"],
+    ["WCR", "WDAIR"],
     false,
     "Source: IMD World Competitiveness Center",
   ),
