@@ -143,7 +143,7 @@ The weaknesses are more varied, from limited government support to low foreign d
 
 ## Switzerland is still among the most competitive countries, but no longer on top
 
-${colorLegend("CHE")} also ranks highly in broader measures of competitiveness. It has climbed on top of IMD's rankings for both overall and digital competitiveness.
+${colorLegend("CHE")} remains near the top of broader competitiveness rankings, placing 3rd in the 2026 IMD World Competitiveness Ranking, down from 1st. It fares less well in the new IMD World Digital and AI Ranking (which complements the former Digital Competitiveness Ranking with a new focus on AI). There it drops out of the top three to 9th of 70 economies. It still ranks 1st for its general regulatory framework and 3rd for talent, but only 31st for AI-specific governance and 28th for AI adoption.
 
 ```js
 display(
@@ -163,45 +163,9 @@ display(
 - Wipo ([2026](https://www.wipo.int/en/web/global-innovation-index)) Global Innovation Index
 - European Commission ([2026](https://research-and-innovation.ec.europa.eu/statistics/performance-indicators/european-innovation-scoreboard_en)) European Innovation Scoreboard
 - IMD ([2026](https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/)) World Competitiveness Ranking
-- IMD ([2025](https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-digital-competitiveness-ranking/)) World Digital Competitiveness Ranking
+- IMD ([2026](https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-digital-competitiveness-ranking/)) World Digital and AI Ranking
 
 #### Other indices
 
 - GEM ([2026](https://gemconsortium.org/reports/latest-global-report)) Global Entrepreneurship Monitor
 - European Commission ([2026](https://projects.research-and-innovation.ec.europa.eu/en/statistics/performance-indicators/european-startup-scaleup-scoreboard#/)) European startup and scaleup scoreborad.<br>The Commission developed a startup scoreboard. However, data is missing for non-european competitors and Switzerland is not included in the full ranking. For selected indicators, see chapter "[Entrepreneurship and Start-ups](b_ens)"
-
-```js
-// ### Customize selection of countries for comparison
-// We have preselected the top 10 countries in the Global Innovation Index plus Israel and compare all indicators against this set of countries (where data is available). You can adjust the selection below, the charts will update automatically.
-
-// Evtl. muss hier wieder die Abhängigkeit von der Israel-Checkbox eingefügt werden.
-// const countries_list = new Map(
-//   df_rank
-//     .filter((d) => d.index === "GII" && d.year === 2024)
-//     .sort((a, b) => a.rank - b.rank)
-//     .map((d) => [d.country, d.iso3])
-// );
-
-// const countries = view(
-//   Inputs.select(countries_list, {
-//     value: [
-//       "CHE",
-//       "SWE",
-//       "USA",
-//       "SGP",
-//       "GBR",
-//       "KOR",
-//       "FIN",
-//       "NLD",
-//       "DEU",
-//       "DNK",
-//       "ISR",
-//     ],
-//     multiple: 3,
-//     auto_expand_horizontally: true,
-//     selected_items_on_top: true,
-//     label:
-//       "Selected countries (add or deselect countries with Ctrl + Left-click)",
-//   })
-// );
-```
