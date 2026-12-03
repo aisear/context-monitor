@@ -1021,962 +1021,1030 @@ AO,AGO,Angola,GII,Global Innovation Index,2026-01-01,136
 CD,COD,Congo - Kinshasa,GII,Global Innovation Index,2026-01-01,137
 NE,NER,Niger,GII,Global Innovation Index,2026-01-01,138
 TD,TCD,Chad,GII,Global Innovation Index,2026-01-01,139
-US,USA,US,WCR,IMD World Competitiveness Ranking,1997-01-01,1
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,1997-01-01,2
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,1997-01-01,3
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,1997-01-01,4
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,1997-01-01,5
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,1997-01-01,6
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,1997-01-01,7
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,1997-01-01,8
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,1997-01-01,9
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,1997-01-01,10
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,1997-01-01,11
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,1997-01-01,12
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,1997-01-01,13
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,1997-01-01,14
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,1997-01-01,15
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,1997-01-01,16
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,1997-01-01,17
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,1997-01-01,18
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,1997-01-01,19
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,1997-01-01,20
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,1997-01-01,21
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,1997-01-01,22
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,1997-01-01,23
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,1997-01-01,24
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,1997-01-01,25
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,1997-01-01,26
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,1997-01-01,27
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,1997-01-01,30
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,1997-01-01,31
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,1997-01-01,32
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,1997-01-01,33
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,1997-01-01,36
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,1997-01-01,38
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,1997-01-01,39
-IN,IND,India,WCR,IMD World Competitiveness Ranking,1997-01-01,41
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,1997-01-01,43
-US,USA,US,WCR,IMD World Competitiveness Ranking,2002-01-01,1
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2002-01-01,2
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2002-01-01,3
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2002-01-01,4
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2002-01-01,5
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2002-01-01,6
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2002-01-01,7
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2002-01-01,8
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2002-01-01,9
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2002-01-01,10
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2002-01-01,11
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2002-01-01,12
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2002-01-01,13
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2002-01-01,14
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2002-01-01,15
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2002-01-01,16
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2002-01-01,17
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2002-01-01,18
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2002-01-01,19
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2002-01-01,20
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2002-01-01,21
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2002-01-01,22
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2002-01-01,23
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2002-01-01,24
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2002-01-01,25
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2002-01-01,26
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2002-01-01,27
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2002-01-01,28
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2002-01-01,29
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2002-01-01,31
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2002-01-01,32
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2002-01-01,33
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2002-01-01,34
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2002-01-01,35
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2002-01-01,36
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2002-01-01,41
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2002-01-01,45
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2002-01-01,47
-US,USA,US,WCR,IMD World Competitiveness Ranking,2007-01-01,1
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2007-01-01,2
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2007-01-01,3
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2007-01-01,4
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2007-01-01,5
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2007-01-01,6
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2007-01-01,7
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2007-01-01,8
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2007-01-01,9
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2007-01-01,10
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2007-01-01,11
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2007-01-01,12
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2007-01-01,13
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2007-01-01,14
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2007-01-01,15
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2007-01-01,16
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2007-01-01,17
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2007-01-01,18
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2007-01-01,19
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2007-01-01,20
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2007-01-01,21
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2007-01-01,22
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2007-01-01,23
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2007-01-01,24
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2007-01-01,25
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2007-01-01,26
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2007-01-01,27
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2007-01-01,28
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2007-01-01,29
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2007-01-01,30
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2007-01-01,31
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2007-01-01,32
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2007-01-01,33
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2007-01-01,36
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2007-01-01,37
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2007-01-01,39
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2007-01-01,40
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2007-01-01,42
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2007-01-01,44
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2007-01-01,52
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2007-01-01,54
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2012-01-01,1
-US,USA,US,WCR,IMD World Competitiveness Ranking,2012-01-01,2
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2012-01-01,3
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2012-01-01,4
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2012-01-01,5
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2012-01-01,6
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2012-01-01,7
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2012-01-01,8
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2012-01-01,9
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2012-01-01,10
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2012-01-01,11
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2012-01-01,12
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2012-01-01,13
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2012-01-01,14
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2012-01-01,15
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2012-01-01,16
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2012-01-01,17
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2012-01-01,18
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2012-01-01,19
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2012-01-01,20
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2012-01-01,21
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2012-01-01,22
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2012-01-01,23
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2012-01-01,24
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2012-01-01,25
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2012-01-01,26
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2012-01-01,27
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2012-01-01,28
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2012-01-01,29
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2012-01-01,30
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2012-01-01,31
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2012-01-01,32
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2012-01-01,33
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2012-01-01,34
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2012-01-01,35
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2012-01-01,36
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2012-01-01,39
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2012-01-01,40
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2012-01-01,41
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2012-01-01,42
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2012-01-01,49
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2012-01-01,51
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2012-01-01,53
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2012-01-01,58
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2017-01-01,1
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2017-01-01,2
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2017-01-01,3
-US,USA,US,WCR,IMD World Competitiveness Ranking,2017-01-01,4
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2017-01-01,5
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2017-01-01,6
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2017-01-01,7
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2017-01-01,8
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2017-01-01,9
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2017-01-01,10
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2017-01-01,11
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2017-01-01,12
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2017-01-01,13
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2017-01-01,14
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2017-01-01,15
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2017-01-01,16
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2017-01-01,17
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2017-01-01,18
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2017-01-01,19
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2017-01-01,20
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2017-01-01,21
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2017-01-01,22
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2017-01-01,23
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2017-01-01,24
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2017-01-01,25
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2017-01-01,26
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2017-01-01,27
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2017-01-01,28
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2017-01-01,29
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2017-01-01,30
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2017-01-01,31
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2017-01-01,32
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2017-01-01,33
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2017-01-01,34
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2017-01-01,35
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2017-01-01,36
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2017-01-01,37
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2017-01-01,38
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2017-01-01,39
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2017-01-01,40
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2017-01-01,42
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2017-01-01,43
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2017-01-01,44
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2017-01-01,45
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2017-01-01,50
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2017-01-01,56
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2017-01-01,57
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2019-01-01,1
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2019-01-01,2
-US,USA,US,WCR,IMD World Competitiveness Ranking,2019-01-01,3
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2019-01-01,4
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2019-01-01,5
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2019-01-01,6
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2019-01-01,7
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2019-01-01,8
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2019-01-01,9
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2019-01-01,10
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2019-01-01,11
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2019-01-01,12
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2019-01-01,13
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2019-01-01,14
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2019-01-01,15
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2019-01-01,16
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2019-01-01,17
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2019-01-01,18
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2019-01-01,19
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2019-01-01,20
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2019-01-01,21
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2019-01-01,22
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2019-01-01,23
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2019-01-01,24
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2019-01-01,25
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2019-01-01,26
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2019-01-01,27
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2019-01-01,28
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2019-01-01,29
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2019-01-01,30
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2019-01-01,31
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2019-01-01,32
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2019-01-01,33
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2019-01-01,34
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2019-01-01,35
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2019-01-01,36
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2019-01-01,37
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2019-01-01,38
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2019-01-01,39
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2019-01-01,40
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2019-01-01,41
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2019-01-01,42
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2019-01-01,43
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2019-01-01,44
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2019-01-01,49
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2019-01-01,57
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2019-01-01,58
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2020-01-01,1
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2020-01-01,2
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2020-01-01,3
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2020-01-01,4
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2020-01-01,5
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2020-01-01,6
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2020-01-01,7
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2020-01-01,8
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2020-01-01,9
-US,USA,US,WCR,IMD World Competitiveness Ranking,2020-01-01,10
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2020-01-01,11
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2020-01-01,12
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2020-01-01,13
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2020-01-01,14
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2020-01-01,15
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2020-01-01,16
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2020-01-01,17
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2020-01-01,18
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2020-01-01,19
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2020-01-01,20
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2020-01-01,21
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2020-01-01,22
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2020-01-01,23
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2020-01-01,24
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2020-01-01,25
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2020-01-01,26
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2020-01-01,27
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2020-01-01,28
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2020-01-01,29
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2020-01-01,30
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2020-01-01,31
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2020-01-01,32
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2020-01-01,33
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2020-01-01,34
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2020-01-01,35
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2020-01-01,36
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2020-01-01,37
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2020-01-01,38
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2020-01-01,39
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2020-01-01,40
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2020-01-01,41
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2020-01-01,42
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2020-01-01,43
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2020-01-01,44
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2020-01-01,49
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2020-01-01,51
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2020-01-01,58
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2021-01-01,1
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2021-01-01,2
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2021-01-01,3
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2021-01-01,4
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2021-01-01,5
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2021-01-01,6
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2021-01-01,7
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2021-01-01,8
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2021-01-01,9
-US,USA,US,WCR,IMD World Competitiveness Ranking,2021-01-01,10
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2021-01-01,11
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2021-01-01,12
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2021-01-01,13
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2021-01-01,14
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2021-01-01,15
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2021-01-01,16
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2021-01-01,17
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2021-01-01,18
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2021-01-01,19
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2021-01-01,20
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2021-01-01,21
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2021-01-01,22
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2021-01-01,23
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2021-01-01,24
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2021-01-01,25
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2021-01-01,26
-IL,ISR,Israel,WCR,IMD World Competitiveness Ranking,2021-01-01,27
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2021-01-01,28
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2021-01-01,29
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2021-01-01,30
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2021-01-01,31
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2021-01-01,32
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2021-01-01,33
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2021-01-01,34
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2021-01-01,35
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2021-01-01,36
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2021-01-01,37
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2021-01-01,38
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2021-01-01,39
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2021-01-01,40
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2021-01-01,41
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2021-01-01,43
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2021-01-01,44
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2021-01-01,46
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2021-01-01,47
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2021-01-01,48
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2021-01-01,49
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2022-01-01,1
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2022-01-01,2
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2022-01-01,3
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2022-01-01,4
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2022-01-01,5
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2022-01-01,6
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2022-01-01,7
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2022-01-01,8
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2022-01-01,9
-US,USA,US,WCR,IMD World Competitiveness Ranking,2022-01-01,10
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2022-01-01,11
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2022-01-01,12
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2022-01-01,13
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2022-01-01,14
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2022-01-01,15
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2022-01-01,16
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2022-01-01,17
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2022-01-01,18
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2022-01-01,19
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2022-01-01,20
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2022-01-01,21
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2022-01-01,22
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2022-01-01,23
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2022-01-01,24
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2022-01-01,26
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2022-01-01,27
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2022-01-01,28
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2022-01-01,29
-BH,BHR,Bahrain,WCR,IMD World Competitiveness Ranking,2022-01-01,30
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2022-01-01,31
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2022-01-01,32
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2022-01-01,33
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2022-01-01,34
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2022-01-01,35
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2022-01-01,36
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2022-01-01,37
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2022-01-01,38
-HU,HUN,Hungary,WCR,IMD World Competitiveness Ranking,2022-01-01,39
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2022-01-01,40
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2022-01-01,41
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2022-01-01,42
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2022-01-01,43
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2022-01-01,44
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2022-01-01,45
-HR,HRV,Croatia,WCR,IMD World Competitiveness Ranking,2022-01-01,46
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2022-01-01,47
-PH,PHL,Philippines,WCR,IMD World Competitiveness Ranking,2022-01-01,48
-SK,SVK,Slovakia,WCR,IMD World Competitiveness Ranking,2022-01-01,49
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2022-01-01,50
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2022-01-01,51
-TR,TUR,Turkey,WCR,IMD World Competitiveness Ranking,2022-01-01,52
-BG,BGR,Bulgaria,WCR,IMD World Competitiveness Ranking,2022-01-01,53
-PE,PER,Peru,WCR,IMD World Competitiveness Ranking,2022-01-01,54
-MX,MEX,Mexico,WCR,IMD World Competitiveness Ranking,2022-01-01,55
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2022-01-01,56
-CO,COL,Colombia,WCR,IMD World Competitiveness Ranking,2022-01-01,57
-BW,BWA,Botswana,WCR,IMD World Competitiveness Ranking,2022-01-01,58
-BR,BRA,Brazil,WCR,IMD World Competitiveness Ranking,2022-01-01,59
-ZA,ZAF,South Africa,WCR,IMD World Competitiveness Ranking,2022-01-01,60
-MN,MNG,Mongolia,WCR,IMD World Competitiveness Ranking,2022-01-01,61
-AR,ARG,Argentina,WCR,IMD World Competitiveness Ranking,2022-01-01,62
-VE,VEN,Venezuela,WCR,IMD World Competitiveness Ranking,2022-01-01,63
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2023-01-01,1
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2023-01-01,2
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2023-01-01,3
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2023-01-01,4
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2023-01-01,5
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2023-01-01,6
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2023-01-01,7
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2023-01-01,8
-US,USA,US,WCR,IMD World Competitiveness Ranking,2023-01-01,9
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2023-01-01,10
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2023-01-01,11
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2023-01-01,12
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2023-01-01,13
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2023-01-01,14
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2023-01-01,15
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2023-01-01,16
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2023-01-01,17
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2023-01-01,18
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2023-01-01,19
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2023-01-01,20
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2023-01-01,21
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2023-01-01,22
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2023-01-01,24
-BH,BHR,Bahrain,WCR,IMD World Competitiveness Ranking,2023-01-01,25
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2023-01-01,26
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2023-01-01,27
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2023-01-01,28
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2023-01-01,29
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2023-01-01,30
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2023-01-01,31
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2023-01-01,32
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2023-01-01,33
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2023-01-01,34
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2023-01-01,35
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2023-01-01,36
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2023-01-01,37
-KW,KWT,Kuwait,WCR,IMD World Competitiveness Ranking,2023-01-01,38
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2023-01-01,39
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2023-01-01,40
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2023-01-01,41
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2023-01-01,42
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2023-01-01,43
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2023-01-01,44
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2023-01-01,45
-HU,HUN,Hungary,WCR,IMD World Competitiveness Ranking,2023-01-01,46
-TR,TUR,Turkey,WCR,IMD World Competitiveness Ranking,2023-01-01,47
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2023-01-01,48
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2023-01-01,49
-HR,HRV,Croatia,WCR,IMD World Competitiveness Ranking,2023-01-01,50
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2023-01-01,51
-PH,PHL,Philippines,WCR,IMD World Competitiveness Ranking,2023-01-01,52
-SK,SVK,Slovakia,WCR,IMD World Competitiveness Ranking,2023-01-01,53
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2023-01-01,54
-PE,PER,Peru,WCR,IMD World Competitiveness Ranking,2023-01-01,55
-MX,MEX,Mexico,WCR,IMD World Competitiveness Ranking,2023-01-01,56
-BG,BGR,Bulgaria,WCR,IMD World Competitiveness Ranking,2023-01-01,57
-CO,COL,Colombia,WCR,IMD World Competitiveness Ranking,2023-01-01,58
-BW,BWA,Botswana,WCR,IMD World Competitiveness Ranking,2023-01-01,59
-BR,BRA,Brazil,WCR,IMD World Competitiveness Ranking,2023-01-01,60
-ZA,ZAF,South Africa,WCR,IMD World Competitiveness Ranking,2023-01-01,61
-MN,MNG,Mongolia,WCR,IMD World Competitiveness Ranking,2023-01-01,62
-AR,ARG,Argentina,WCR,IMD World Competitiveness Ranking,2023-01-01,63
-VE,VEN,Venezuela,WCR,IMD World Competitiveness Ranking,2023-01-01,64
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2024-01-01,1
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2024-01-01,2
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2024-01-01,3
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2024-01-01,4
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2024-01-01,5
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2024-01-01,6
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2024-01-01,7
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2024-01-01,8
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2024-01-01,9
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2024-01-01,10
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2024-01-01,11
-US,USA,US,WCR,IMD World Competitiveness Ranking,2024-01-01,12
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2024-01-01,13
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2024-01-01,14
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2024-01-01,15
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2024-01-01,16
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2024-01-01,17
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2024-01-01,18
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2024-01-01,19
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2024-01-01,20
-BH,BHR,Bahrain,WCR,IMD World Competitiveness Ranking,2024-01-01,21
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2024-01-01,23
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2024-01-01,24
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2024-01-01,25
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2024-01-01,26
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2024-01-01,27
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2024-01-01,28
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2024-01-01,29
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2024-01-01,30
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2024-01-01,31
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2024-01-01,32
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2024-01-01,33
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2024-01-01,34
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2024-01-01,35
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2024-01-01,36
-KW,KWT,Kuwait,WCR,IMD World Competitiveness Ranking,2024-01-01,37
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2024-01-01,38
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2024-01-01,39
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2024-01-01,40
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2024-01-01,41
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2024-01-01,42
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2024-01-01,43
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2024-01-01,44
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2024-01-01,45
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2024-01-01,46
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2024-01-01,47
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2024-01-01,48
-PR,PRI,Puerto Rico,WCR,IMD World Competitiveness Ranking,2024-01-01,49
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2024-01-01,50
-HR,HRV,Croatia,WCR,IMD World Competitiveness Ranking,2024-01-01,51
-PH,PHL,Philippines,WCR,IMD World Competitiveness Ranking,2024-01-01,52
-TR,TUR,Turkey,WCR,IMD World Competitiveness Ranking,2024-01-01,53
-HU,HUN,Hungary,WCR,IMD World Competitiveness Ranking,2024-01-01,54
-BW,BWA,Botswana,WCR,IMD World Competitiveness Ranking,2024-01-01,55
-MX,MEX,Mexico,WCR,IMD World Competitiveness Ranking,2024-01-01,56
-CO,COL,Colombia,WCR,IMD World Competitiveness Ranking,2024-01-01,57
-BG,BGR,Bulgaria,WCR,IMD World Competitiveness Ranking,2024-01-01,58
-SK,SVK,Slovakia,WCR,IMD World Competitiveness Ranking,2024-01-01,59
-ZA,ZAF,South Africa,WCR,IMD World Competitiveness Ranking,2024-01-01,60
-MN,MNG,Mongolia,WCR,IMD World Competitiveness Ranking,2024-01-01,61
-BR,BRA,Brazil,WCR,IMD World Competitiveness Ranking,2024-01-01,62
-PE,PER,Peru,WCR,IMD World Competitiveness Ranking,2024-01-01,63
-NG,NGA,Nigeria,WCR,IMD World Competitiveness Ranking,2024-01-01,64
-GH,GHA,Ghana,WCR,IMD World Competitiveness Ranking,2024-01-01,65
-AR,ARG,Argentina,WCR,IMD World Competitiveness Ranking,2024-01-01,66
-VE,VEN,Venezuela,WCR,IMD World Competitiveness Ranking,2024-01-01,67
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2025-01-01,1
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2025-01-01,2
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2025-01-01,3
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2025-01-01,4
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2025-01-01,5
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2025-01-01,6
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2025-01-01,7
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2025-01-01,8
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2025-01-01,9
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2025-01-01,10
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2025-01-01,11
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2025-01-01,12
-US,USA,US,WCR,IMD World Competitiveness Ranking,2025-01-01,13
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2025-01-01,14
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2025-01-01,15
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2025-01-01,16
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2025-01-01,17
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2025-01-01,18
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2025-01-01,19
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2025-01-01,20
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2025-01-01,21
-BH,BHR,Bahrain,WCR,IMD World Competitiveness Ranking,2025-01-01,22
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2025-01-01,23
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2025-01-01,24
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2025-01-01,25
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2025-01-01,26
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2025-01-01,27
-OM,OMN,Oman,WCR,IMD World Competitiveness Ranking,2025-01-01,28
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2025-01-01,29
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2025-01-01,30
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2025-01-01,31
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2025-01-01,32
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2025-01-01,33
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2025-01-01,34
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2025-01-01,35
-KW,KWT,Kuwait,WCR,IMD World Competitiveness Ranking,2025-01-01,36
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2025-01-01,37
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2025-01-01,38
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2025-01-01,39
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2025-01-01,40
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2025-01-01,41
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2025-01-01,42
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2025-01-01,43
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2025-01-01,44
-PR,PRI,Puerto Rico,WCR,IMD World Competitiveness Ranking,2025-01-01,45
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2025-01-01,46
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2025-01-01,47
-HU,HUN,Hungary,WCR,IMD World Competitiveness Ranking,2025-01-01,48
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2025-01-01,49
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2025-01-01,50
-PH,PHL,Philippines,WCR,IMD World Competitiveness Ranking,2025-01-01,51
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2025-01-01,52
-HR,HRV,Croatia,WCR,IMD World Competitiveness Ranking,2025-01-01,53
-CO,COL,Colombia,WCR,IMD World Competitiveness Ranking,2025-01-01,54
-MX,MEX,Mexico,WCR,IMD World Competitiveness Ranking,2025-01-01,55
-KE,KEN,Kenya,WCR,IMD World Competitiveness Ranking,2025-01-01,56
-BG,BGR,Bulgaria,WCR,IMD World Competitiveness Ranking,2025-01-01,57
-BR,BRA,Brazil,WCR,IMD World Competitiveness Ranking,2025-01-01,58
-BW,BWA,Botswana,WCR,IMD World Competitiveness Ranking,2025-01-01,59
-PE,PER,Peru,WCR,IMD World Competitiveness Ranking,2025-01-01,60
-GH,GHA,Ghana,WCR,IMD World Competitiveness Ranking,2025-01-01,61
-AR,ARG,Argentina,WCR,IMD World Competitiveness Ranking,2025-01-01,62
-SK,SVK,Slovakia,WCR,IMD World Competitiveness Ranking,2025-01-01,63
-ZA,ZAF,South Africa,WCR,IMD World Competitiveness Ranking,2025-01-01,64
-MN,MNG,Mongolia,WCR,IMD World Competitiveness Ranking,2025-01-01,65
-TR,TUR,Turkey,WCR,IMD World Competitiveness Ranking,2025-01-01,66
-NG,NGA,Nigeria,WCR,IMD World Competitiveness Ranking,2025-01-01,67
-NA,NAM,Namibia,WCR,IMD World Competitiveness Ranking,2025-01-01,68
-VE,VEN,Venezuela,WCR,IMD World Competitiveness Ranking,2025-01-01,69
-SG,SGP,Singapore,WCR,IMD World Competitiveness Ranking,2026-01-01,1
-HK,HKG,Hong Kong,WCR,IMD World Competitiveness Ranking,2026-01-01,2
-CH,CHE,Switzerland,WCR,IMD World Competitiveness Ranking,2026-01-01,3
-TW,TWN,Taiwan,WCR,IMD World Competitiveness Ranking,2026-01-01,4
-AE,ARE,United Arab Emirates,WCR,IMD World Competitiveness Ranking,2026-01-01,5
-DK,DNK,Denmark,WCR,IMD World Competitiveness Ranking,2026-01-01,6
-IE,IRL,Ireland,WCR,IMD World Competitiveness Ranking,2026-01-01,7
-NL,NLD,Netherlands,WCR,IMD World Competitiveness Ranking,2026-01-01,8
-SE,SWE,Sweden,WCR,IMD World Competitiveness Ranking,2026-01-01,9
-US,USA,US,WCR,IMD World Competitiveness Ranking,2026-01-01,10
-QA,QAT,Qatar,WCR,IMD World Competitiveness Ranking,2026-01-01,11
-CN,CHN,China,WCR,IMD World Competitiveness Ranking,2026-01-01,12
-SA,SAU,Saudi Arabia,WCR,IMD World Competitiveness Ranking,2026-01-01,13
-LU,LUX,Luxembourg,WCR,IMD World Competitiveness Ranking,2026-01-01,14
-MY,MYS,Malaysia,WCR,IMD World Competitiveness Ranking,2026-01-01,15
-CA,CAN,Canada,WCR,IMD World Competitiveness Ranking,2026-01-01,16
-AU,AUS,Australia,WCR,IMD World Competitiveness Ranking,2026-01-01,17
-NO,NOR,Norway,WCR,IMD World Competitiveness Ranking,2026-01-01,18
-FI,FIN,Finland,WCR,IMD World Competitiveness Ranking,2026-01-01,19
-BH,BHR,Bahrain,WCR,IMD World Competitiveness Ranking,2026-01-01,20
-KR,KOR,South Korea,WCR,IMD World Competitiveness Ranking,2026-01-01,21
-IS,ISL,Iceland,WCR,IMD World Competitiveness Ranking,2026-01-01,22
-DE,DEU,Germany,WCR,IMD World Competitiveness Ranking,2026-01-01,23
-GB,GBR,UK,WCR,IMD World Competitiveness Ranking,2026-01-01,24
-OM,OMN,Oman,WCR,IMD World Competitiveness Ranking,2026-01-01,25
-TH,THA,Thailand,WCR,IMD World Competitiveness Ranking,2026-01-01,26
-VN,VNM,Vietnam,WCR,IMD World Competitiveness Ranking,2026-01-01,27
-EE,EST,Estonia,WCR,IMD World Competitiveness Ranking,2026-01-01,28
-AT,AUT,Austria,WCR,IMD World Competitiveness Ranking,2026-01-01,29
-JP,JPN,Japan,WCR,IMD World Competitiveness Ranking,2026-01-01,30
-KW,KWT,Kuwait,WCR,IMD World Competitiveness Ranking,2026-01-01,31
-BE,BEL,Belgium,WCR,IMD World Competitiveness Ranking,2026-01-01,32
-CZ,CZE,Czechia,WCR,IMD World Competitiveness Ranking,2026-01-01,33
-LT,LTU,Lithuania,WCR,IMD World Competitiveness Ranking,2026-01-01,34
-LV,LVA,Latvia,WCR,IMD World Competitiveness Ranking,2026-01-01,35
-FR,FRA,France,WCR,IMD World Competitiveness Ranking,2026-01-01,36
-NZ,NZL,New Zealand,WCR,IMD World Competitiveness Ranking,2026-01-01,37
-KZ,KAZ,Kazakhstan,WCR,IMD World Competitiveness Ranking,2026-01-01,38
-ES,ESP,Spain,WCR,IMD World Competitiveness Ranking,2026-01-01,39
-PT,PRT,Portugal,WCR,IMD World Competitiveness Ranking,2026-01-01,40
-PL,POL,Poland,WCR,IMD World Competitiveness Ranking,2026-01-01,41
-CY,CYP,Cyprus,WCR,IMD World Competitiveness Ranking,2026-01-01,42
-CL,CHL,Chile,WCR,IMD World Competitiveness Ranking,2026-01-01,43
-IN,IND,India,WCR,IMD World Competitiveness Ranking,2026-01-01,44
-IT,ITA,Italy,WCR,IMD World Competitiveness Ranking,2026-01-01,45
-JO,JOR,Jordan,WCR,IMD World Competitiveness Ranking,2026-01-01,46
-PH,PHL,Philippines,WCR,IMD World Competitiveness Ranking,2026-01-01,47
-ID,IDN,Indonesia,WCR,IMD World Competitiveness Ranking,2026-01-01,48
-SI,SVN,Slovenia,WCR,IMD World Competitiveness Ranking,2026-01-01,49
-GR,GRC,Greece,WCR,IMD World Competitiveness Ranking,2026-01-01,50
-HU,HUN,Hungary,WCR,IMD World Competitiveness Ranking,2026-01-01,51
-PR,PRI,Puerto Rico,WCR,IMD World Competitiveness Ranking,2026-01-01,52
-HR,HRV,Croatia,WCR,IMD World Competitiveness Ranking,2026-01-01,53
-ZA,ZAF,South Africa,WCR,IMD World Competitiveness Ranking,2026-01-01,54
-KE,KEN,Kenya,WCR,IMD World Competitiveness Ranking,2026-01-01,55
-BG,BGR,Bulgaria,WCR,IMD World Competitiveness Ranking,2026-01-01,56
-TR,TUR,Turkey,WCR,IMD World Competitiveness Ranking,2026-01-01,57
-AR,ARG,Argentina,WCR,IMD World Competitiveness Ranking,2026-01-01,58
-CO,COL,Colombia,WCR,IMD World Competitiveness Ranking,2026-01-01,59
-PE,PER,Peru,WCR,IMD World Competitiveness Ranking,2026-01-01,60
-RO,ROU,Romania,WCR,IMD World Competitiveness Ranking,2026-01-01,61
-MX,MEX,Mexico,WCR,IMD World Competitiveness Ranking,2026-01-01,62
-SK,SVK,Slovakia,WCR,IMD World Competitiveness Ranking,2026-01-01,63
-GH,GHA,Ghana,WCR,IMD World Competitiveness Ranking,2026-01-01,64
-BR,BRA,Brazil,WCR,IMD World Competitiveness Ranking,2026-01-01,65
-BW,BWA,Botswana,WCR,IMD World Competitiveness Ranking,2026-01-01,66
-MN,MNG,Mongolia,WCR,IMD World Competitiveness Ranking,2026-01-01,67
-NG,NGA,Nigeria,WCR,IMD World Competitiveness Ranking,2026-01-01,68
-NA,NAM,Namibia,WCR,IMD World Competitiveness Ranking,2026-01-01,69
-VE,VEN,Venezuela,WCR,IMD World Competitiveness Ranking,2026-01-01,70
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,1
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,2
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,3
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,4
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,5
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,6
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,7
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,8
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,9
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,10
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,11
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,12
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,13
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,14
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,15
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,16
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,17
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,18
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,19
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,20
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,21
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,22
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,23
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,24
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,25
-MY,MYS,Malaysia,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,26
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,27
-ES,ESP,Spain,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,28
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,29
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2019-01-01,30
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,1
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,2
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,3
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,4
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,5
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,6
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,7
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,8
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,9
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,10
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,11
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,12
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,13
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,14
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,15
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,16
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,17
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,18
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,19
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,20
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,21
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,22
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,23
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,24
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,25
-MY,MYS,Malaysia,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,26
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,27
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,28
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,29
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2020-01-01,30
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,1
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,2
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,3
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,4
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,5
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,6
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,7
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,8
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,9
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,10
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,11
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,12
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,13
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,14
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,15
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,16
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,17
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,18
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,19
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,20
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,21
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,22
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,23
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,24
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,25
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,26
-MY,MYS,Malaysia,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,27
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,28
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,29
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2021-01-01,30
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,1
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,2
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,3
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,4
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,5
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,6
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,7
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,8
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,9
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,10
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,11
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,12
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,13
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,14
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,15
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,16
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,17
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,18
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,19
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,20
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,21
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,22
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,23
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,24
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,25
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,26
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,27
-ES,ESP,Spain,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,28
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,29
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2022-01-01,30
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,1
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,2
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,3
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,4
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,5
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,6
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,7
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,8
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,9
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,10
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,11
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,12
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,13
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,14
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,15
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,16
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,17
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,18
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,19
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,20
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,21
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,22
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,23
-CZ,CZE,Czechia,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,24
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,25
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,26
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,27
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,28
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,29
-SA,SAU,Saudi Arabia,WDCR,IMD World Digital Competitiveness Ranking,2023-01-01,30
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,1
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,2
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,3
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,4
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,5
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,6
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,7
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,8
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,9
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,10
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,11
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,12
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,13
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,14
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,15
-IL,ISR,Israel,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,16
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,17
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,18
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,19
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,20
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,21
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,22
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,23
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,24
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,25
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,26
-SA,SAU,Saudi Arabia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,27
-ES,ESP,Spain,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,28
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,29
-BH,BHR,Bahrain,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,30
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,31
-CZ,CZE,Czechia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,32
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,33
-KZ,KAZ,Kazakhstan,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,34
-PT,PRT,Portugal,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,35
-MY,MYS,Malaysia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,36
-TH,THA,Thailand,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,37
-LV,LVA,Latvia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,38
-PL,POL,Poland,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,39
-IT,ITA,Italy,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,40
-SI,SVN,Slovenia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,41
-CL,CHL,Chile,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,42
-ID,IDN,Indonesia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,43
-PR,PRI,Puerto Rico,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,44
-KW,KWT,Kuwait,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,45
-HR,HRV,Croatia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,46
-RO,ROU,Romania,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,47
-CY,CYP,Cyprus,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,48
-GR,GRC,Greece,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,49
-JO,JOR,Jordan,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,50
-IN,IND,India,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,51
-SK,SVK,Slovakia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,52
-HU,HUN,Hungary,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,53
-ZA,ZAF,South Africa,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,54
-TR,TUR,Turkey,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,55
-BG,BGR,Bulgaria,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,56
-BR,BRA,Brazil,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,57
-CO,COL,Colombia,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,58
-MX,MEX,Mexico,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,59
-PH,PHL,Philippines,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,61
-AR,ARG,Argentina,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,62
-NG,NGA,Nigeria,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,66
-VE,VEN,Venezuela,WDCR,IMD World Digital Competitiveness Ranking,2024-01-01,67
-CH,CHE,Switzerland,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,1
-US,USA,US,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,2
-SG,SGP,Singapore,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,3
-HK,HKG,Hong Kong,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,4
-DK,DNK,Denmark,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,5
-NL,NLD,Netherlands,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,6
-CA,CAN,Canada,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,7
-SE,SWE,Sweden,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,8
-AE,ARE,United Arab Emirates,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,9
-TW,TWN,Taiwan,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,10
-FI,FIN,Finland,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,11
-CN,CHN,China,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,12
-NO,NOR,Norway,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,13
-IS,ISL,Iceland,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,14
-KR,KOR,South Korea,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,15
-IE,IRL,Ireland,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,16
-LT,LTU,Lithuania,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,17
-DE,DEU,Germany,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,18
-GB,GBR,UK,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,19
-QA,QAT,Qatar,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,20
-FR,FRA,France,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,21
-SA,SAU,Saudi Arabia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,22
-AU,AUS,Australia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,23
-AT,AUT,Austria,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,24
-BE,BEL,Belgium,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,25
-EE,EST,Estonia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,26
-LU,LUX,Luxembourg,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,27
-NZ,NZL,New Zealand,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,28
-ES,ESP,Spain,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,29
-JP,JPN,Japan,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,30
-LV,LVA,Latvia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,31
-BH,BHR,Bahrain,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,32
-PT,PRT,Portugal,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,33
-MY,MYS,Malaysia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,34
-CZ,CZE,Czechia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,35
-OM,OMN,Oman,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,36
-PR,PRI,Puerto Rico,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,37
-TH,THA,Thailand,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,38
-KZ,KAZ,Kazakhstan,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,39
-IT,ITA,Italy,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,40
-SI,SVN,Slovenia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,41
-KW,KWT,Kuwait,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,42
-CL,CHL,Chile,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,43
-JO,JOR,Jordan,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,44
-PL,POL,Poland,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,45
-HU,HUN,Hungary,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,46
-RO,ROU,Romania,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,47
-CY,CYP,Cyprus,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,48
-GR,GRC,Greece,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,49
-IN,IND,India,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,50
-ID,IDN,Indonesia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,51
-HR,HRV,Croatia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,52
-BR,BRA,Brazil,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,53
-ZA,ZAF,South Africa,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,54
-CO,COL,Colombia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,55
-PH,PHL,Philippines,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,56
-SK,SVK,Slovakia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,57
-BG,BGR,Bulgaria,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,58
-MX,MEX,Mexico,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,59
-AR,ARG,Argentina,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,60
-BW,BWA,Botswana,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,61
-KE,KEN,Kenya,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,62
-TR,TUR,Turkey,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,63
-PE,PER,Peru,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,64
-GH,GHA,Ghana,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,65
-NA,NAM,Namibia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,66
-MN,MNG,Mongolia,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,67
-NG,NGA,Nigeria,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,68
-VE,VEN,Venezuela,WDCR,IMD World Digital Competitiveness Ranking,2025-01-01,69
+US,USA,US,WCR,World Competitiveness Ranking,1997-01-01,1
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,1997-01-01,2
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,1997-01-01,3
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,1997-01-01,4
+NO,NOR,Norway,WCR,World Competitiveness Ranking,1997-01-01,5
+CA,CAN,Canada,WCR,World Competitiveness Ranking,1997-01-01,6
+FI,FIN,Finland,WCR,World Competitiveness Ranking,1997-01-01,7
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,1997-01-01,8
+GB,GBR,UK,WCR,World Competitiveness Ranking,1997-01-01,9
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,1997-01-01,10
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,1997-01-01,11
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,1997-01-01,12
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,1997-01-01,13
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,1997-01-01,14
+AU,AUS,Australia,WCR,World Competitiveness Ranking,1997-01-01,15
+DE,DEU,Germany,WCR,World Competitiveness Ranking,1997-01-01,16
+JP,JPN,Japan,WCR,World Competitiveness Ranking,1997-01-01,17
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,1997-01-01,18
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,1997-01-01,19
+AT,AUT,Austria,WCR,World Competitiveness Ranking,1997-01-01,20
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,1997-01-01,21
+FR,FRA,France,WCR,World Competitiveness Ranking,1997-01-01,22
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,1997-01-01,23
+CL,CHL,Chile,WCR,World Competitiveness Ranking,1997-01-01,24
+IL,ISR,Israel,WCR,World Competitiveness Ranking,1997-01-01,25
+ES,ESP,Spain,WCR,World Competitiveness Ranking,1997-01-01,26
+CN,CHN,China,WCR,World Competitiveness Ranking,1997-01-01,27
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,1997-01-01,30
+TH,THA,Thailand,WCR,World Competitiveness Ranking,1997-01-01,31
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,1997-01-01,32
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,1997-01-01,33
+GR,GRC,Greece,WCR,World Competitiveness Ranking,1997-01-01,36
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,1997-01-01,38
+IT,ITA,Italy,WCR,World Competitiveness Ranking,1997-01-01,39
+IN,IND,India,WCR,World Competitiveness Ranking,1997-01-01,41
+PL,POL,Poland,WCR,World Competitiveness Ranking,1997-01-01,43
+US,USA,US,WCR,World Competitiveness Ranking,2002-01-01,1
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2002-01-01,2
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2002-01-01,3
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2002-01-01,4
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2002-01-01,5
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2002-01-01,6
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2002-01-01,7
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2002-01-01,8
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2002-01-01,9
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2002-01-01,10
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2002-01-01,11
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2002-01-01,12
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2002-01-01,13
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2002-01-01,14
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2002-01-01,15
+GB,GBR,UK,WCR,World Competitiveness Ranking,2002-01-01,16
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2002-01-01,17
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2002-01-01,18
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2002-01-01,19
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2002-01-01,20
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2002-01-01,21
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2002-01-01,22
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2002-01-01,23
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2002-01-01,24
+FR,FRA,France,WCR,World Competitiveness Ranking,2002-01-01,25
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2002-01-01,26
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2002-01-01,27
+CN,CHN,China,WCR,World Competitiveness Ranking,2002-01-01,28
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2002-01-01,29
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2002-01-01,31
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2002-01-01,32
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2002-01-01,33
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2002-01-01,34
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2002-01-01,35
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2002-01-01,36
+IN,IND,India,WCR,World Competitiveness Ranking,2002-01-01,41
+PL,POL,Poland,WCR,World Competitiveness Ranking,2002-01-01,45
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2002-01-01,47
+US,USA,US,WCR,World Competitiveness Ranking,2007-01-01,1
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2007-01-01,2
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2007-01-01,3
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2007-01-01,4
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2007-01-01,5
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2007-01-01,6
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2007-01-01,7
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2007-01-01,8
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2007-01-01,9
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2007-01-01,10
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2007-01-01,11
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2007-01-01,12
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2007-01-01,13
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2007-01-01,14
+CN,CHN,China,WCR,World Competitiveness Ranking,2007-01-01,15
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2007-01-01,16
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2007-01-01,17
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2007-01-01,18
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2007-01-01,19
+GB,GBR,UK,WCR,World Competitiveness Ranking,2007-01-01,20
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2007-01-01,21
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2007-01-01,22
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2007-01-01,23
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2007-01-01,24
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2007-01-01,25
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2007-01-01,26
+IN,IND,India,WCR,World Competitiveness Ranking,2007-01-01,27
+FR,FRA,France,WCR,World Competitiveness Ranking,2007-01-01,28
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2007-01-01,29
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2007-01-01,30
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2007-01-01,31
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2007-01-01,32
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2007-01-01,33
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2007-01-01,36
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2007-01-01,37
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2007-01-01,39
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2007-01-01,40
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2007-01-01,42
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2007-01-01,44
+PL,POL,Poland,WCR,World Competitiveness Ranking,2007-01-01,52
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2007-01-01,54
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2012-01-01,1
+US,USA,US,WCR,World Competitiveness Ranking,2012-01-01,2
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2012-01-01,3
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2012-01-01,4
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2012-01-01,5
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2012-01-01,6
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2012-01-01,7
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2012-01-01,8
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2012-01-01,9
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2012-01-01,10
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2012-01-01,11
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2012-01-01,12
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2012-01-01,13
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2012-01-01,14
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2012-01-01,15
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2012-01-01,16
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2012-01-01,17
+GB,GBR,UK,WCR,World Competitiveness Ranking,2012-01-01,18
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2012-01-01,19
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2012-01-01,20
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2012-01-01,21
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2012-01-01,22
+CN,CHN,China,WCR,World Competitiveness Ranking,2012-01-01,23
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2012-01-01,24
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2012-01-01,25
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2012-01-01,26
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2012-01-01,27
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2012-01-01,28
+FR,FRA,France,WCR,World Competitiveness Ranking,2012-01-01,29
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2012-01-01,30
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2012-01-01,31
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2012-01-01,32
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2012-01-01,33
+PL,POL,Poland,WCR,World Competitiveness Ranking,2012-01-01,34
+IN,IND,India,WCR,World Competitiveness Ranking,2012-01-01,35
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2012-01-01,36
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2012-01-01,39
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2012-01-01,40
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2012-01-01,41
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2012-01-01,42
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2012-01-01,49
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2012-01-01,51
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2012-01-01,53
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2012-01-01,58
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2017-01-01,1
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2017-01-01,2
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2017-01-01,3
+US,USA,US,WCR,World Competitiveness Ranking,2017-01-01,4
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2017-01-01,5
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2017-01-01,6
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2017-01-01,7
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2017-01-01,8
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2017-01-01,9
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2017-01-01,10
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2017-01-01,11
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2017-01-01,12
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2017-01-01,13
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2017-01-01,14
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2017-01-01,15
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2017-01-01,16
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2017-01-01,17
+CN,CHN,China,WCR,World Competitiveness Ranking,2017-01-01,18
+GB,GBR,UK,WCR,World Competitiveness Ranking,2017-01-01,19
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2017-01-01,20
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2017-01-01,21
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2017-01-01,22
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2017-01-01,23
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2017-01-01,24
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2017-01-01,25
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2017-01-01,26
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2017-01-01,27
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2017-01-01,28
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2017-01-01,29
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2017-01-01,30
+FR,FRA,France,WCR,World Competitiveness Ranking,2017-01-01,31
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2017-01-01,32
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2017-01-01,33
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2017-01-01,34
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2017-01-01,35
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2017-01-01,36
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2017-01-01,37
+PL,POL,Poland,WCR,World Competitiveness Ranking,2017-01-01,38
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2017-01-01,39
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2017-01-01,40
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2017-01-01,42
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2017-01-01,43
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2017-01-01,44
+IN,IND,India,WCR,World Competitiveness Ranking,2017-01-01,45
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2017-01-01,50
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2017-01-01,56
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2017-01-01,57
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2019-01-01,1
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2019-01-01,2
+US,USA,US,WCR,World Competitiveness Ranking,2019-01-01,3
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2019-01-01,4
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2019-01-01,5
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2019-01-01,6
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2019-01-01,7
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2019-01-01,8
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2019-01-01,9
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2019-01-01,10
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2019-01-01,11
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2019-01-01,12
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2019-01-01,13
+CN,CHN,China,WCR,World Competitiveness Ranking,2019-01-01,14
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2019-01-01,15
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2019-01-01,16
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2019-01-01,17
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2019-01-01,18
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2019-01-01,19
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2019-01-01,20
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2019-01-01,21
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2019-01-01,22
+GB,GBR,UK,WCR,World Competitiveness Ranking,2019-01-01,23
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2019-01-01,24
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2019-01-01,25
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2019-01-01,26
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2019-01-01,27
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2019-01-01,28
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2019-01-01,29
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2019-01-01,30
+FR,FRA,France,WCR,World Competitiveness Ranking,2019-01-01,31
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2019-01-01,32
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2019-01-01,33
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2019-01-01,34
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2019-01-01,35
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2019-01-01,36
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2019-01-01,37
+PL,POL,Poland,WCR,World Competitiveness Ranking,2019-01-01,38
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2019-01-01,39
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2019-01-01,40
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2019-01-01,41
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2019-01-01,42
+IN,IND,India,WCR,World Competitiveness Ranking,2019-01-01,43
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2019-01-01,44
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2019-01-01,49
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2019-01-01,57
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2019-01-01,58
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2020-01-01,1
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2020-01-01,2
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2020-01-01,3
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2020-01-01,4
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2020-01-01,5
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2020-01-01,6
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2020-01-01,7
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2020-01-01,8
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2020-01-01,9
+US,USA,US,WCR,World Competitiveness Ranking,2020-01-01,10
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2020-01-01,11
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2020-01-01,12
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2020-01-01,13
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2020-01-01,14
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2020-01-01,15
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2020-01-01,16
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2020-01-01,17
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2020-01-01,18
+GB,GBR,UK,WCR,World Competitiveness Ranking,2020-01-01,19
+CN,CHN,China,WCR,World Competitiveness Ranking,2020-01-01,20
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2020-01-01,21
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2020-01-01,22
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2020-01-01,23
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2020-01-01,24
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2020-01-01,25
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2020-01-01,26
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2020-01-01,27
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2020-01-01,28
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2020-01-01,29
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2020-01-01,30
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2020-01-01,31
+FR,FRA,France,WCR,World Competitiveness Ranking,2020-01-01,32
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2020-01-01,33
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2020-01-01,34
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2020-01-01,35
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2020-01-01,36
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2020-01-01,37
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2020-01-01,38
+PL,POL,Poland,WCR,World Competitiveness Ranking,2020-01-01,39
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2020-01-01,40
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2020-01-01,41
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2020-01-01,42
+IN,IND,India,WCR,World Competitiveness Ranking,2020-01-01,43
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2020-01-01,44
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2020-01-01,49
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2020-01-01,51
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2020-01-01,58
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2021-01-01,1
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2021-01-01,2
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2021-01-01,3
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2021-01-01,4
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2021-01-01,5
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2021-01-01,6
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2021-01-01,7
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2021-01-01,8
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2021-01-01,9
+US,USA,US,WCR,World Competitiveness Ranking,2021-01-01,10
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2021-01-01,11
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2021-01-01,12
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2021-01-01,13
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2021-01-01,14
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2021-01-01,15
+CN,CHN,China,WCR,World Competitiveness Ranking,2021-01-01,16
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2021-01-01,17
+GB,GBR,UK,WCR,World Competitiveness Ranking,2021-01-01,18
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2021-01-01,19
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2021-01-01,20
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2021-01-01,21
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2021-01-01,22
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2021-01-01,23
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2021-01-01,24
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2021-01-01,25
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2021-01-01,26
+IL,ISR,Israel,WCR,World Competitiveness Ranking,2021-01-01,27
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2021-01-01,28
+FR,FRA,France,WCR,World Competitiveness Ranking,2021-01-01,29
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2021-01-01,30
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2021-01-01,31
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2021-01-01,32
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2021-01-01,33
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2021-01-01,34
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2021-01-01,35
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2021-01-01,36
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2021-01-01,37
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2021-01-01,38
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2021-01-01,39
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2021-01-01,40
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2021-01-01,41
+IN,IND,India,WCR,World Competitiveness Ranking,2021-01-01,43
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2021-01-01,44
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2021-01-01,46
+PL,POL,Poland,WCR,World Competitiveness Ranking,2021-01-01,47
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2021-01-01,48
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2021-01-01,49
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2022-01-01,1
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2022-01-01,2
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2022-01-01,3
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2022-01-01,4
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2022-01-01,5
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2022-01-01,6
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2022-01-01,7
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2022-01-01,8
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2022-01-01,9
+US,USA,US,WCR,World Competitiveness Ranking,2022-01-01,10
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2022-01-01,11
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2022-01-01,12
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2022-01-01,13
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2022-01-01,14
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2022-01-01,15
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2022-01-01,16
+CN,CHN,China,WCR,World Competitiveness Ranking,2022-01-01,17
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2022-01-01,18
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2022-01-01,19
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2022-01-01,20
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2022-01-01,21
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2022-01-01,22
+GB,GBR,UK,WCR,World Competitiveness Ranking,2022-01-01,23
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2022-01-01,24
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2022-01-01,26
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2022-01-01,27
+FR,FRA,France,WCR,World Competitiveness Ranking,2022-01-01,28
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2022-01-01,29
+BH,BHR,Bahrain,WCR,World Competitiveness Ranking,2022-01-01,30
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2022-01-01,31
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2022-01-01,32
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2022-01-01,33
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2022-01-01,34
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2022-01-01,35
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2022-01-01,36
+IN,IND,India,WCR,World Competitiveness Ranking,2022-01-01,37
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2022-01-01,38
+HU,HUN,Hungary,WCR,World Competitiveness Ranking,2022-01-01,39
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2022-01-01,40
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2022-01-01,41
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2022-01-01,42
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2022-01-01,43
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2022-01-01,44
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2022-01-01,45
+HR,HRV,Croatia,WCR,World Competitiveness Ranking,2022-01-01,46
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2022-01-01,47
+PH,PHL,Philippines,WCR,World Competitiveness Ranking,2022-01-01,48
+SK,SVK,Slovakia,WCR,World Competitiveness Ranking,2022-01-01,49
+PL,POL,Poland,WCR,World Competitiveness Ranking,2022-01-01,50
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2022-01-01,51
+TR,TUR,Turkey,WCR,World Competitiveness Ranking,2022-01-01,52
+BG,BGR,Bulgaria,WCR,World Competitiveness Ranking,2022-01-01,53
+PE,PER,Peru,WCR,World Competitiveness Ranking,2022-01-01,54
+MX,MEX,Mexico,WCR,World Competitiveness Ranking,2022-01-01,55
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2022-01-01,56
+CO,COL,Colombia,WCR,World Competitiveness Ranking,2022-01-01,57
+BW,BWA,Botswana,WCR,World Competitiveness Ranking,2022-01-01,58
+BR,BRA,Brazil,WCR,World Competitiveness Ranking,2022-01-01,59
+ZA,ZAF,South Africa,WCR,World Competitiveness Ranking,2022-01-01,60
+MN,MNG,Mongolia,WCR,World Competitiveness Ranking,2022-01-01,61
+AR,ARG,Argentina,WCR,World Competitiveness Ranking,2022-01-01,62
+VE,VEN,Venezuela,WCR,World Competitiveness Ranking,2022-01-01,63
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2023-01-01,1
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2023-01-01,2
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2023-01-01,3
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2023-01-01,4
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2023-01-01,5
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2023-01-01,6
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2023-01-01,7
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2023-01-01,8
+US,USA,US,WCR,World Competitiveness Ranking,2023-01-01,9
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2023-01-01,10
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2023-01-01,11
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2023-01-01,12
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2023-01-01,13
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2023-01-01,14
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2023-01-01,15
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2023-01-01,16
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2023-01-01,17
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2023-01-01,18
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2023-01-01,19
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2023-01-01,20
+CN,CHN,China,WCR,World Competitiveness Ranking,2023-01-01,21
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2023-01-01,22
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2023-01-01,24
+BH,BHR,Bahrain,WCR,World Competitiveness Ranking,2023-01-01,25
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2023-01-01,26
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2023-01-01,27
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2023-01-01,28
+GB,GBR,UK,WCR,World Competitiveness Ranking,2023-01-01,29
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2023-01-01,30
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2023-01-01,31
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2023-01-01,32
+FR,FRA,France,WCR,World Competitiveness Ranking,2023-01-01,33
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2023-01-01,34
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2023-01-01,35
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2023-01-01,36
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2023-01-01,37
+KW,KWT,Kuwait,WCR,World Competitiveness Ranking,2023-01-01,38
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2023-01-01,39
+IN,IND,India,WCR,World Competitiveness Ranking,2023-01-01,40
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2023-01-01,41
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2023-01-01,42
+PL,POL,Poland,WCR,World Competitiveness Ranking,2023-01-01,43
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2023-01-01,44
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2023-01-01,45
+HU,HUN,Hungary,WCR,World Competitiveness Ranking,2023-01-01,46
+TR,TUR,Turkey,WCR,World Competitiveness Ranking,2023-01-01,47
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2023-01-01,48
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2023-01-01,49
+HR,HRV,Croatia,WCR,World Competitiveness Ranking,2023-01-01,50
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2023-01-01,51
+PH,PHL,Philippines,WCR,World Competitiveness Ranking,2023-01-01,52
+SK,SVK,Slovakia,WCR,World Competitiveness Ranking,2023-01-01,53
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2023-01-01,54
+PE,PER,Peru,WCR,World Competitiveness Ranking,2023-01-01,55
+MX,MEX,Mexico,WCR,World Competitiveness Ranking,2023-01-01,56
+BG,BGR,Bulgaria,WCR,World Competitiveness Ranking,2023-01-01,57
+CO,COL,Colombia,WCR,World Competitiveness Ranking,2023-01-01,58
+BW,BWA,Botswana,WCR,World Competitiveness Ranking,2023-01-01,59
+BR,BRA,Brazil,WCR,World Competitiveness Ranking,2023-01-01,60
+ZA,ZAF,South Africa,WCR,World Competitiveness Ranking,2023-01-01,61
+MN,MNG,Mongolia,WCR,World Competitiveness Ranking,2023-01-01,62
+AR,ARG,Argentina,WCR,World Competitiveness Ranking,2023-01-01,63
+VE,VEN,Venezuela,WCR,World Competitiveness Ranking,2023-01-01,64
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2024-01-01,1
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2024-01-01,2
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2024-01-01,3
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2024-01-01,4
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2024-01-01,5
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2024-01-01,6
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2024-01-01,7
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2024-01-01,8
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2024-01-01,9
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2024-01-01,10
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2024-01-01,11
+US,USA,US,WCR,World Competitiveness Ranking,2024-01-01,12
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2024-01-01,13
+CN,CHN,China,WCR,World Competitiveness Ranking,2024-01-01,14
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2024-01-01,15
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2024-01-01,16
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2024-01-01,17
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2024-01-01,18
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2024-01-01,19
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2024-01-01,20
+BH,BHR,Bahrain,WCR,World Competitiveness Ranking,2024-01-01,21
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2024-01-01,23
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2024-01-01,24
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2024-01-01,25
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2024-01-01,26
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2024-01-01,27
+GB,GBR,UK,WCR,World Competitiveness Ranking,2024-01-01,28
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2024-01-01,29
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2024-01-01,30
+FR,FRA,France,WCR,World Competitiveness Ranking,2024-01-01,31
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2024-01-01,32
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2024-01-01,33
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2024-01-01,34
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2024-01-01,35
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2024-01-01,36
+KW,KWT,Kuwait,WCR,World Competitiveness Ranking,2024-01-01,37
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2024-01-01,38
+IN,IND,India,WCR,World Competitiveness Ranking,2024-01-01,39
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2024-01-01,40
+PL,POL,Poland,WCR,World Competitiveness Ranking,2024-01-01,41
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2024-01-01,42
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2024-01-01,43
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2024-01-01,44
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2024-01-01,45
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2024-01-01,46
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2024-01-01,47
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2024-01-01,48
+PR,PRI,Puerto Rico,WCR,World Competitiveness Ranking,2024-01-01,49
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2024-01-01,50
+HR,HRV,Croatia,WCR,World Competitiveness Ranking,2024-01-01,51
+PH,PHL,Philippines,WCR,World Competitiveness Ranking,2024-01-01,52
+TR,TUR,Turkey,WCR,World Competitiveness Ranking,2024-01-01,53
+HU,HUN,Hungary,WCR,World Competitiveness Ranking,2024-01-01,54
+BW,BWA,Botswana,WCR,World Competitiveness Ranking,2024-01-01,55
+MX,MEX,Mexico,WCR,World Competitiveness Ranking,2024-01-01,56
+CO,COL,Colombia,WCR,World Competitiveness Ranking,2024-01-01,57
+BG,BGR,Bulgaria,WCR,World Competitiveness Ranking,2024-01-01,58
+SK,SVK,Slovakia,WCR,World Competitiveness Ranking,2024-01-01,59
+ZA,ZAF,South Africa,WCR,World Competitiveness Ranking,2024-01-01,60
+MN,MNG,Mongolia,WCR,World Competitiveness Ranking,2024-01-01,61
+BR,BRA,Brazil,WCR,World Competitiveness Ranking,2024-01-01,62
+PE,PER,Peru,WCR,World Competitiveness Ranking,2024-01-01,63
+NG,NGA,Nigeria,WCR,World Competitiveness Ranking,2024-01-01,64
+GH,GHA,Ghana,WCR,World Competitiveness Ranking,2024-01-01,65
+AR,ARG,Argentina,WCR,World Competitiveness Ranking,2024-01-01,66
+VE,VEN,Venezuela,WCR,World Competitiveness Ranking,2024-01-01,67
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2025-01-01,1
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2025-01-01,2
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2025-01-01,3
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2025-01-01,4
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2025-01-01,5
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2025-01-01,6
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2025-01-01,7
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2025-01-01,8
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2025-01-01,9
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2025-01-01,10
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2025-01-01,11
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2025-01-01,12
+US,USA,US,WCR,World Competitiveness Ranking,2025-01-01,13
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2025-01-01,14
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2025-01-01,15
+CN,CHN,China,WCR,World Competitiveness Ranking,2025-01-01,16
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2025-01-01,17
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2025-01-01,18
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2025-01-01,19
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2025-01-01,20
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2025-01-01,21
+BH,BHR,Bahrain,WCR,World Competitiveness Ranking,2025-01-01,22
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2025-01-01,23
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2025-01-01,24
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2025-01-01,25
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2025-01-01,26
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2025-01-01,27
+OM,OMN,Oman,WCR,World Competitiveness Ranking,2025-01-01,28
+GB,GBR,UK,WCR,World Competitiveness Ranking,2025-01-01,29
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2025-01-01,30
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2025-01-01,31
+FR,FRA,France,WCR,World Competitiveness Ranking,2025-01-01,32
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2025-01-01,33
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2025-01-01,34
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2025-01-01,35
+KW,KWT,Kuwait,WCR,World Competitiveness Ranking,2025-01-01,36
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2025-01-01,37
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2025-01-01,38
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2025-01-01,39
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2025-01-01,40
+IN,IND,India,WCR,World Competitiveness Ranking,2025-01-01,41
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2025-01-01,42
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2025-01-01,43
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2025-01-01,44
+PR,PRI,Puerto Rico,WCR,World Competitiveness Ranking,2025-01-01,45
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2025-01-01,46
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2025-01-01,47
+HU,HUN,Hungary,WCR,World Competitiveness Ranking,2025-01-01,48
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2025-01-01,49
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2025-01-01,50
+PH,PHL,Philippines,WCR,World Competitiveness Ranking,2025-01-01,51
+PL,POL,Poland,WCR,World Competitiveness Ranking,2025-01-01,52
+HR,HRV,Croatia,WCR,World Competitiveness Ranking,2025-01-01,53
+CO,COL,Colombia,WCR,World Competitiveness Ranking,2025-01-01,54
+MX,MEX,Mexico,WCR,World Competitiveness Ranking,2025-01-01,55
+KE,KEN,Kenya,WCR,World Competitiveness Ranking,2025-01-01,56
+BG,BGR,Bulgaria,WCR,World Competitiveness Ranking,2025-01-01,57
+BR,BRA,Brazil,WCR,World Competitiveness Ranking,2025-01-01,58
+BW,BWA,Botswana,WCR,World Competitiveness Ranking,2025-01-01,59
+PE,PER,Peru,WCR,World Competitiveness Ranking,2025-01-01,60
+GH,GHA,Ghana,WCR,World Competitiveness Ranking,2025-01-01,61
+AR,ARG,Argentina,WCR,World Competitiveness Ranking,2025-01-01,62
+SK,SVK,Slovakia,WCR,World Competitiveness Ranking,2025-01-01,63
+ZA,ZAF,South Africa,WCR,World Competitiveness Ranking,2025-01-01,64
+MN,MNG,Mongolia,WCR,World Competitiveness Ranking,2025-01-01,65
+TR,TUR,Turkey,WCR,World Competitiveness Ranking,2025-01-01,66
+NG,NGA,Nigeria,WCR,World Competitiveness Ranking,2025-01-01,67
+NA,NAM,Namibia,WCR,World Competitiveness Ranking,2025-01-01,68
+VE,VEN,Venezuela,WCR,World Competitiveness Ranking,2025-01-01,69
+SG,SGP,Singapore,WCR,World Competitiveness Ranking,2026-01-01,1
+HK,HKG,Hong Kong,WCR,World Competitiveness Ranking,2026-01-01,2
+CH,CHE,Switzerland,WCR,World Competitiveness Ranking,2026-01-01,3
+TW,TWN,Taiwan,WCR,World Competitiveness Ranking,2026-01-01,4
+AE,ARE,United Arab Emirates,WCR,World Competitiveness Ranking,2026-01-01,5
+DK,DNK,Denmark,WCR,World Competitiveness Ranking,2026-01-01,6
+IE,IRL,Ireland,WCR,World Competitiveness Ranking,2026-01-01,7
+NL,NLD,Netherlands,WCR,World Competitiveness Ranking,2026-01-01,8
+SE,SWE,Sweden,WCR,World Competitiveness Ranking,2026-01-01,9
+US,USA,US,WCR,World Competitiveness Ranking,2026-01-01,10
+QA,QAT,Qatar,WCR,World Competitiveness Ranking,2026-01-01,11
+CN,CHN,China,WCR,World Competitiveness Ranking,2026-01-01,12
+SA,SAU,Saudi Arabia,WCR,World Competitiveness Ranking,2026-01-01,13
+LU,LUX,Luxembourg,WCR,World Competitiveness Ranking,2026-01-01,14
+MY,MYS,Malaysia,WCR,World Competitiveness Ranking,2026-01-01,15
+CA,CAN,Canada,WCR,World Competitiveness Ranking,2026-01-01,16
+AU,AUS,Australia,WCR,World Competitiveness Ranking,2026-01-01,17
+NO,NOR,Norway,WCR,World Competitiveness Ranking,2026-01-01,18
+FI,FIN,Finland,WCR,World Competitiveness Ranking,2026-01-01,19
+BH,BHR,Bahrain,WCR,World Competitiveness Ranking,2026-01-01,20
+KR,KOR,South Korea,WCR,World Competitiveness Ranking,2026-01-01,21
+IS,ISL,Iceland,WCR,World Competitiveness Ranking,2026-01-01,22
+DE,DEU,Germany,WCR,World Competitiveness Ranking,2026-01-01,23
+GB,GBR,UK,WCR,World Competitiveness Ranking,2026-01-01,24
+OM,OMN,Oman,WCR,World Competitiveness Ranking,2026-01-01,25
+TH,THA,Thailand,WCR,World Competitiveness Ranking,2026-01-01,26
+VN,VNM,Vietnam,WCR,World Competitiveness Ranking,2026-01-01,27
+EE,EST,Estonia,WCR,World Competitiveness Ranking,2026-01-01,28
+AT,AUT,Austria,WCR,World Competitiveness Ranking,2026-01-01,29
+JP,JPN,Japan,WCR,World Competitiveness Ranking,2026-01-01,30
+KW,KWT,Kuwait,WCR,World Competitiveness Ranking,2026-01-01,31
+BE,BEL,Belgium,WCR,World Competitiveness Ranking,2026-01-01,32
+CZ,CZE,Czechia,WCR,World Competitiveness Ranking,2026-01-01,33
+LT,LTU,Lithuania,WCR,World Competitiveness Ranking,2026-01-01,34
+LV,LVA,Latvia,WCR,World Competitiveness Ranking,2026-01-01,35
+FR,FRA,France,WCR,World Competitiveness Ranking,2026-01-01,36
+NZ,NZL,New Zealand,WCR,World Competitiveness Ranking,2026-01-01,37
+KZ,KAZ,Kazakhstan,WCR,World Competitiveness Ranking,2026-01-01,38
+ES,ESP,Spain,WCR,World Competitiveness Ranking,2026-01-01,39
+PT,PRT,Portugal,WCR,World Competitiveness Ranking,2026-01-01,40
+PL,POL,Poland,WCR,World Competitiveness Ranking,2026-01-01,41
+CY,CYP,Cyprus,WCR,World Competitiveness Ranking,2026-01-01,42
+CL,CHL,Chile,WCR,World Competitiveness Ranking,2026-01-01,43
+IN,IND,India,WCR,World Competitiveness Ranking,2026-01-01,44
+IT,ITA,Italy,WCR,World Competitiveness Ranking,2026-01-01,45
+JO,JOR,Jordan,WCR,World Competitiveness Ranking,2026-01-01,46
+PH,PHL,Philippines,WCR,World Competitiveness Ranking,2026-01-01,47
+ID,IDN,Indonesia,WCR,World Competitiveness Ranking,2026-01-01,48
+SI,SVN,Slovenia,WCR,World Competitiveness Ranking,2026-01-01,49
+GR,GRC,Greece,WCR,World Competitiveness Ranking,2026-01-01,50
+HU,HUN,Hungary,WCR,World Competitiveness Ranking,2026-01-01,51
+PR,PRI,Puerto Rico,WCR,World Competitiveness Ranking,2026-01-01,52
+HR,HRV,Croatia,WCR,World Competitiveness Ranking,2026-01-01,53
+ZA,ZAF,South Africa,WCR,World Competitiveness Ranking,2026-01-01,54
+KE,KEN,Kenya,WCR,World Competitiveness Ranking,2026-01-01,55
+BG,BGR,Bulgaria,WCR,World Competitiveness Ranking,2026-01-01,56
+TR,TUR,Turkey,WCR,World Competitiveness Ranking,2026-01-01,57
+AR,ARG,Argentina,WCR,World Competitiveness Ranking,2026-01-01,58
+CO,COL,Colombia,WCR,World Competitiveness Ranking,2026-01-01,59
+PE,PER,Peru,WCR,World Competitiveness Ranking,2026-01-01,60
+RO,ROU,Romania,WCR,World Competitiveness Ranking,2026-01-01,61
+MX,MEX,Mexico,WCR,World Competitiveness Ranking,2026-01-01,62
+SK,SVK,Slovakia,WCR,World Competitiveness Ranking,2026-01-01,63
+GH,GHA,Ghana,WCR,World Competitiveness Ranking,2026-01-01,64
+BR,BRA,Brazil,WCR,World Competitiveness Ranking,2026-01-01,65
+BW,BWA,Botswana,WCR,World Competitiveness Ranking,2026-01-01,66
+MN,MNG,Mongolia,WCR,World Competitiveness Ranking,2026-01-01,67
+NG,NGA,Nigeria,WCR,World Competitiveness Ranking,2026-01-01,68
+NA,NAM,Namibia,WCR,World Competitiveness Ranking,2026-01-01,69
+VE,VEN,Venezuela,WCR,World Competitiveness Ranking,2026-01-01,70
+FI,FIN,Finland,WDAIR,World Digital and AI Ranking,2022-01-01,2
+DK,DNK,Denmark,WDAIR,World Digital and AI Ranking,2022-01-01,3
+NL,NLD,Netherlands,WDAIR,World Digital and AI Ranking,2022-01-01,4
+SE,SWE,Sweden,WDAIR,World Digital and AI Ranking,2022-01-01,5
+US,USA,US,WDAIR,World Digital and AI Ranking,2022-01-01,1
+SG,SGP,Singapore,WDAIR,World Digital and AI Ranking,2022-01-01,6
+CH,CHE,Switzerland,WDAIR,World Digital and AI Ranking,2022-01-01,7
+CA,CAN,Canada,WDAIR,World Digital and AI Ranking,2022-01-01,8
+NO,NOR,Norway,WDAIR,World Digital and AI Ranking,2022-01-01,9
+KR,KOR,South Korea,WDAIR,World Digital and AI Ranking,2022-01-01,10
+GB,GBR,UK,WDAIR,World Digital and AI Ranking,2022-01-01,11
+AU,AUS,Australia,WDAIR,World Digital and AI Ranking,2022-01-01,12
+HK,HKG,Hong Kong,WDAIR,World Digital and AI Ranking,2022-01-01,13
+DE,DEU,Germany,WDAIR,World Digital and AI Ranking,2022-01-01,14
+IE,IRL,Ireland,WDAIR,World Digital and AI Ranking,2022-01-01,15
+AT,AUT,Austria,WDAIR,World Digital and AI Ranking,2022-01-01,16
+TW,TWN,Taiwan,WDAIR,World Digital and AI Ranking,2022-01-01,17
+AE,ARE,United Arab Emirates,WDAIR,World Digital and AI Ranking,2022-01-01,18
+IS,ISL,Iceland,WDAIR,World Digital and AI Ranking,2022-01-01,19
+CN,CHN,China,WDAIR,World Digital and AI Ranking,2022-01-01,20
+EE,EST,Estonia,WDAIR,World Digital and AI Ranking,2022-01-01,21
+FR,FRA,France,WDAIR,World Digital and AI Ranking,2022-01-01,22
+BE,BEL,Belgium,WDAIR,World Digital and AI Ranking,2022-01-01,23
+LT,LTU,Lithuania,WDAIR,World Digital and AI Ranking,2022-01-01,24
+ES,ESP,Spain,WDAIR,World Digital and AI Ranking,2022-01-01,25
+JP,JPN,Japan,WDAIR,World Digital and AI Ranking,2022-01-01,26
+LU,LUX,Luxembourg,WDAIR,World Digital and AI Ranking,2022-01-01,27
+NZ,NZL,New Zealand,WDAIR,World Digital and AI Ranking,2022-01-01,28
+CZ,CZE,Czechia,WDAIR,World Digital and AI Ranking,2022-01-01,29
+IT,ITA,Italy,WDAIR,World Digital and AI Ranking,2022-01-01,30
+QA,QAT,Qatar,WDAIR,World Digital and AI Ranking,2022-01-01,31
+SA,SAU,Saudi Arabia,WDAIR,World Digital and AI Ranking,2022-01-01,32
+PT,PRT,Portugal,WDAIR,World Digital and AI Ranking,2022-01-01,33
+SI,SVN,Slovenia,WDAIR,World Digital and AI Ranking,2022-01-01,34
+BH,BHR,Bahrain,WDAIR,World Digital and AI Ranking,2022-01-01,35
+MY,MYS,Malaysia,WDAIR,World Digital and AI Ranking,2022-01-01,36
+LV,LVA,Latvia,WDAIR,World Digital and AI Ranking,2022-01-01,37
+KZ,KAZ,Kazakhstan,WDAIR,World Digital and AI Ranking,2022-01-01,38
+IN,IND,India,WDAIR,World Digital and AI Ranking,2022-01-01,39
+PR,PRI,Puerto Rico,WDAIR,World Digital and AI Ranking,2022-01-01,40
+CL,CHL,Chile,WDAIR,World Digital and AI Ranking,2022-01-01,41
+TH,THA,Thailand,WDAIR,World Digital and AI Ranking,2022-01-01,42
+CY,CYP,Cyprus,WDAIR,World Digital and AI Ranking,2022-01-01,43
+GR,GRC,Greece,WDAIR,World Digital and AI Ranking,2022-01-01,44
+HU,HUN,Hungary,WDAIR,World Digital and AI Ranking,2022-01-01,45
+PL,POL,Poland,WDAIR,World Digital and AI Ranking,2022-01-01,46
+ID,IDN,Indonesia,WDAIR,World Digital and AI Ranking,2022-01-01,47
+OM,OMN,Oman,WDAIR,World Digital and AI Ranking,2022-01-01,48
+HR,HRV,Croatia,WDAIR,World Digital and AI Ranking,2022-01-01,49
+KW,KWT,Kuwait,WDAIR,World Digital and AI Ranking,2022-01-01,50
+SK,SVK,Slovakia,WDAIR,World Digital and AI Ranking,2022-01-01,51
+BG,BGR,Bulgaria,WDAIR,World Digital and AI Ranking,2022-01-01,52
+BR,BRA,Brazil,WDAIR,World Digital and AI Ranking,2022-01-01,53
+RO,ROU,Romania,WDAIR,World Digital and AI Ranking,2022-01-01,54
+TR,TUR,Turkey,WDAIR,World Digital and AI Ranking,2022-01-01,55
+JO,JOR,Jordan,WDAIR,World Digital and AI Ranking,2022-01-01,56
+MX,MEX,Mexico,WDAIR,World Digital and AI Ranking,2022-01-01,57
+VN,VNM,Vietnam,WDAIR,World Digital and AI Ranking,2022-01-01,58
+PH,PHL,Philippines,WDAIR,World Digital and AI Ranking,2022-01-01,59
+PE,PER,Peru,WDAIR,World Digital and AI Ranking,2022-01-01,60
+CO,COL,Colombia,WDAIR,World Digital and AI Ranking,2022-01-01,61
+ZA,ZAF,South Africa,WDAIR,World Digital and AI Ranking,2022-01-01,62
+AR,ARG,Argentina,WDAIR,World Digital and AI Ranking,2022-01-01,63
+GH,GHA,Ghana,WDAIR,World Digital and AI Ranking,2022-01-01,64
+BW,BWA,Botswana,WDAIR,World Digital and AI Ranking,2022-01-01,65
+KE,KEN,Kenya,WDAIR,World Digital and AI Ranking,2022-01-01,66
+NA,NAM,Namibia,WDAIR,World Digital and AI Ranking,2022-01-01,67
+MN,MNG,Mongolia,WDAIR,World Digital and AI Ranking,2022-01-01,68
+NG,NGA,Nigeria,WDAIR,World Digital and AI Ranking,2022-01-01,69
+VE,VEN,Venezuela,WDAIR,World Digital and AI Ranking,2022-01-01,70
+US,USA,US,WDAIR,World Digital and AI Ranking,2023-01-01,1
+NL,NLD,Netherlands,WDAIR,World Digital and AI Ranking,2023-01-01,2
+DK,DNK,Denmark,WDAIR,World Digital and AI Ranking,2023-01-01,3
+FI,FIN,Finland,WDAIR,World Digital and AI Ranking,2023-01-01,4
+SG,SGP,Singapore,WDAIR,World Digital and AI Ranking,2023-01-01,5
+CA,CAN,Canada,WDAIR,World Digital and AI Ranking,2023-01-01,6
+CH,CHE,Switzerland,WDAIR,World Digital and AI Ranking,2023-01-01,7
+SE,SWE,Sweden,WDAIR,World Digital and AI Ranking,2023-01-01,8
+KR,KOR,South Korea,WDAIR,World Digital and AI Ranking,2023-01-01,9
+IE,IRL,Ireland,WDAIR,World Digital and AI Ranking,2023-01-01,10
+GB,GBR,UK,WDAIR,World Digital and AI Ranking,2023-01-01,11
+NO,NOR,Norway,WDAIR,World Digital and AI Ranking,2023-01-01,12
+BE,BEL,Belgium,WDAIR,World Digital and AI Ranking,2023-01-01,13
+AU,AUS,Australia,WDAIR,World Digital and AI Ranking,2023-01-01,14
+TW,TWN,Taiwan,WDAIR,World Digital and AI Ranking,2023-01-01,15
+HK,HKG,Hong Kong,WDAIR,World Digital and AI Ranking,2023-01-01,16
+DE,DEU,Germany,WDAIR,World Digital and AI Ranking,2023-01-01,17
+AE,ARE,United Arab Emirates,WDAIR,World Digital and AI Ranking,2023-01-01,18
+IS,ISL,Iceland,WDAIR,World Digital and AI Ranking,2023-01-01,19
+AT,AUT,Austria,WDAIR,World Digital and AI Ranking,2023-01-01,20
+CN,CHN,China,WDAIR,World Digital and AI Ranking,2023-01-01,21
+EE,EST,Estonia,WDAIR,World Digital and AI Ranking,2023-01-01,22
+FR,FRA,France,WDAIR,World Digital and AI Ranking,2023-01-01,23
+CZ,CZE,Czechia,WDAIR,World Digital and AI Ranking,2023-01-01,24
+JP,JPN,Japan,WDAIR,World Digital and AI Ranking,2023-01-01,25
+NZ,NZL,New Zealand,WDAIR,World Digital and AI Ranking,2023-01-01,26
+ES,ESP,Spain,WDAIR,World Digital and AI Ranking,2023-01-01,27
+LU,LUX,Luxembourg,WDAIR,World Digital and AI Ranking,2023-01-01,28
+LT,LTU,Lithuania,WDAIR,World Digital and AI Ranking,2023-01-01,29
+SA,SAU,Saudi Arabia,WDAIR,World Digital and AI Ranking,2023-01-01,30
+QA,QAT,Qatar,WDAIR,World Digital and AI Ranking,2023-01-01,31
+IT,ITA,Italy,WDAIR,World Digital and AI Ranking,2023-01-01,32
+MY,MYS,Malaysia,WDAIR,World Digital and AI Ranking,2023-01-01,33
+PT,PRT,Portugal,WDAIR,World Digital and AI Ranking,2023-01-01,34
+BH,BHR,Bahrain,WDAIR,World Digital and AI Ranking,2023-01-01,35
+TH,THA,Thailand,WDAIR,World Digital and AI Ranking,2023-01-01,36
+SI,SVN,Slovenia,WDAIR,World Digital and AI Ranking,2023-01-01,37
+PL,POL,Poland,WDAIR,World Digital and AI Ranking,2023-01-01,38
+CL,CHL,Chile,WDAIR,World Digital and AI Ranking,2023-01-01,39
+ID,IDN,Indonesia,WDAIR,World Digital and AI Ranking,2023-01-01,40
+IN,IND,India,WDAIR,World Digital and AI Ranking,2023-01-01,41
+KZ,KAZ,Kazakhstan,WDAIR,World Digital and AI Ranking,2023-01-01,42
+PR,PRI,Puerto Rico,WDAIR,World Digital and AI Ranking,2023-01-01,43
+GR,GRC,Greece,WDAIR,World Digital and AI Ranking,2023-01-01,44
+OM,OMN,Oman,WDAIR,World Digital and AI Ranking,2023-01-01,45
+LV,LVA,Latvia,WDAIR,World Digital and AI Ranking,2023-01-01,46
+CY,CYP,Cyprus,WDAIR,World Digital and AI Ranking,2023-01-01,47
+HU,HUN,Hungary,WDAIR,World Digital and AI Ranking,2023-01-01,48
+HR,HRV,Croatia,WDAIR,World Digital and AI Ranking,2023-01-01,49
+SK,SVK,Slovakia,WDAIR,World Digital and AI Ranking,2023-01-01,50
+RO,ROU,Romania,WDAIR,World Digital and AI Ranking,2023-01-01,51
+KW,KWT,Kuwait,WDAIR,World Digital and AI Ranking,2023-01-01,52
+TR,TUR,Turkey,WDAIR,World Digital and AI Ranking,2023-01-01,53
+JO,JOR,Jordan,WDAIR,World Digital and AI Ranking,2023-01-01,54
+BR,BRA,Brazil,WDAIR,World Digital and AI Ranking,2023-01-01,55
+PH,PHL,Philippines,WDAIR,World Digital and AI Ranking,2023-01-01,56
+BG,BGR,Bulgaria,WDAIR,World Digital and AI Ranking,2023-01-01,57
+VN,VNM,Vietnam,WDAIR,World Digital and AI Ranking,2023-01-01,58
+CO,COL,Colombia,WDAIR,World Digital and AI Ranking,2023-01-01,59
+MX,MEX,Mexico,WDAIR,World Digital and AI Ranking,2023-01-01,60
+PE,PER,Peru,WDAIR,World Digital and AI Ranking,2023-01-01,61
+ZA,ZAF,South Africa,WDAIR,World Digital and AI Ranking,2023-01-01,62
+AR,ARG,Argentina,WDAIR,World Digital and AI Ranking,2023-01-01,63
+BW,BWA,Botswana,WDAIR,World Digital and AI Ranking,2023-01-01,64
+GH,GHA,Ghana,WDAIR,World Digital and AI Ranking,2023-01-01,65
+KE,KEN,Kenya,WDAIR,World Digital and AI Ranking,2023-01-01,66
+MN,MNG,Mongolia,WDAIR,World Digital and AI Ranking,2023-01-01,67
+NA,NAM,Namibia,WDAIR,World Digital and AI Ranking,2023-01-01,68
+NG,NGA,Nigeria,WDAIR,World Digital and AI Ranking,2023-01-01,69
+VE,VEN,Venezuela,WDAIR,World Digital and AI Ranking,2023-01-01,70
+SG,SGP,Singapore,WDAIR,World Digital and AI Ranking,2024-01-01,1
+DK,DNK,Denmark,WDAIR,World Digital and AI Ranking,2024-01-01,2
+US,USA,US,WDAIR,World Digital and AI Ranking,2024-01-01,3
+CH,CHE,Switzerland,WDAIR,World Digital and AI Ranking,2024-01-01,4
+SE,SWE,Sweden,WDAIR,World Digital and AI Ranking,2024-01-01,5
+NL,NLD,Netherlands,WDAIR,World Digital and AI Ranking,2024-01-01,6
+IE,IRL,Ireland,WDAIR,World Digital and AI Ranking,2024-01-01,7
+FI,FIN,Finland,WDAIR,World Digital and AI Ranking,2024-01-01,8
+KR,KOR,South Korea,WDAIR,World Digital and AI Ranking,2024-01-01,9
+CA,CAN,Canada,WDAIR,World Digital and AI Ranking,2024-01-01,10
+NO,NOR,Norway,WDAIR,World Digital and AI Ranking,2024-01-01,11
+HK,HKG,Hong Kong,WDAIR,World Digital and AI Ranking,2024-01-01,12
+AU,AUS,Australia,WDAIR,World Digital and AI Ranking,2024-01-01,13
+TW,TWN,Taiwan,WDAIR,World Digital and AI Ranking,2024-01-01,14
+CN,CHN,China,WDAIR,World Digital and AI Ranking,2024-01-01,15
+GB,GBR,UK,WDAIR,World Digital and AI Ranking,2024-01-01,16
+AE,ARE,United Arab Emirates,WDAIR,World Digital and AI Ranking,2024-01-01,17
+DE,DEU,Germany,WDAIR,World Digital and AI Ranking,2024-01-01,18
+FR,FRA,France,WDAIR,World Digital and AI Ranking,2024-01-01,19
+IS,ISL,Iceland,WDAIR,World Digital and AI Ranking,2024-01-01,20
+BE,BEL,Belgium,WDAIR,World Digital and AI Ranking,2024-01-01,21
+SA,SAU,Saudi Arabia,WDAIR,World Digital and AI Ranking,2024-01-01,22
+AT,AUT,Austria,WDAIR,World Digital and AI Ranking,2024-01-01,23
+EE,EST,Estonia,WDAIR,World Digital and AI Ranking,2024-01-01,24
+LT,LTU,Lithuania,WDAIR,World Digital and AI Ranking,2024-01-01,25
+JP,JPN,Japan,WDAIR,World Digital and AI Ranking,2024-01-01,26
+LU,LUX,Luxembourg,WDAIR,World Digital and AI Ranking,2024-01-01,27
+QA,QAT,Qatar,WDAIR,World Digital and AI Ranking,2024-01-01,28
+ES,ESP,Spain,WDAIR,World Digital and AI Ranking,2024-01-01,29
+CZ,CZE,Czechia,WDAIR,World Digital and AI Ranking,2024-01-01,30
+IT,ITA,Italy,WDAIR,World Digital and AI Ranking,2024-01-01,31
+ID,IDN,Indonesia,WDAIR,World Digital and AI Ranking,2024-01-01,32
+NZ,NZL,New Zealand,WDAIR,World Digital and AI Ranking,2024-01-01,33
+PT,PRT,Portugal,WDAIR,World Digital and AI Ranking,2024-01-01,34
+OM,OMN,Oman,WDAIR,World Digital and AI Ranking,2024-01-01,35
+BH,BHR,Bahrain,WDAIR,World Digital and AI Ranking,2024-01-01,36
+MY,MYS,Malaysia,WDAIR,World Digital and AI Ranking,2024-01-01,37
+IN,IND,India,WDAIR,World Digital and AI Ranking,2024-01-01,38
+TH,THA,Thailand,WDAIR,World Digital and AI Ranking,2024-01-01,39
+KZ,KAZ,Kazakhstan,WDAIR,World Digital and AI Ranking,2024-01-01,40
+PL,POL,Poland,WDAIR,World Digital and AI Ranking,2024-01-01,41
+LV,LVA,Latvia,WDAIR,World Digital and AI Ranking,2024-01-01,42
+SI,SVN,Slovenia,WDAIR,World Digital and AI Ranking,2024-01-01,43
+CL,CHL,Chile,WDAIR,World Digital and AI Ranking,2024-01-01,44
+GR,GRC,Greece,WDAIR,World Digital and AI Ranking,2024-01-01,45
+JO,JOR,Jordan,WDAIR,World Digital and AI Ranking,2024-01-01,46
+PR,PRI,Puerto Rico,WDAIR,World Digital and AI Ranking,2024-01-01,47
+CY,CYP,Cyprus,WDAIR,World Digital and AI Ranking,2024-01-01,48
+KW,KWT,Kuwait,WDAIR,World Digital and AI Ranking,2024-01-01,49
+RO,ROU,Romania,WDAIR,World Digital and AI Ranking,2024-01-01,50
+HR,HRV,Croatia,WDAIR,World Digital and AI Ranking,2024-01-01,51
+BR,BRA,Brazil,WDAIR,World Digital and AI Ranking,2024-01-01,52
+TR,TUR,Turkey,WDAIR,World Digital and AI Ranking,2024-01-01,53
+VN,VNM,Vietnam,WDAIR,World Digital and AI Ranking,2024-01-01,54
+ZA,ZAF,South Africa,WDAIR,World Digital and AI Ranking,2024-01-01,55
+HU,HUN,Hungary,WDAIR,World Digital and AI Ranking,2024-01-01,56
+CO,COL,Colombia,WDAIR,World Digital and AI Ranking,2024-01-01,57
+SK,SVK,Slovakia,WDAIR,World Digital and AI Ranking,2024-01-01,58
+PH,PHL,Philippines,WDAIR,World Digital and AI Ranking,2024-01-01,59
+MX,MEX,Mexico,WDAIR,World Digital and AI Ranking,2024-01-01,60
+BG,BGR,Bulgaria,WDAIR,World Digital and AI Ranking,2024-01-01,61
+AR,ARG,Argentina,WDAIR,World Digital and AI Ranking,2024-01-01,62
+KE,KEN,Kenya,WDAIR,World Digital and AI Ranking,2024-01-01,63
+PE,PER,Peru,WDAIR,World Digital and AI Ranking,2024-01-01,64
+BW,BWA,Botswana,WDAIR,World Digital and AI Ranking,2024-01-01,65
+GH,GHA,Ghana,WDAIR,World Digital and AI Ranking,2024-01-01,66
+MN,MNG,Mongolia,WDAIR,World Digital and AI Ranking,2024-01-01,67
+NG,NGA,Nigeria,WDAIR,World Digital and AI Ranking,2024-01-01,68
+NA,NAM,Namibia,WDAIR,World Digital and AI Ranking,2024-01-01,69
+VE,VEN,Venezuela,WDAIR,World Digital and AI Ranking,2024-01-01,70
+CA,CAN,Canada,WDAIR,World Digital and AI Ranking,2025-01-01,1
+SG,SGP,Singapore,WDAIR,World Digital and AI Ranking,2025-01-01,2
+CH,CHE,Switzerland,WDAIR,World Digital and AI Ranking,2025-01-01,3
+US,USA,US,WDAIR,World Digital and AI Ranking,2025-01-01,4
+DK,DNK,Denmark,WDAIR,World Digital and AI Ranking,2025-01-01,5
+NL,NLD,Netherlands,WDAIR,World Digital and AI Ranking,2025-01-01,6
+SE,SWE,Sweden,WDAIR,World Digital and AI Ranking,2025-01-01,7
+FI,FIN,Finland,WDAIR,World Digital and AI Ranking,2025-01-01,8
+HK,HKG,Hong Kong,WDAIR,World Digital and AI Ranking,2025-01-01,9
+AE,ARE,United Arab Emirates,WDAIR,World Digital and AI Ranking,2025-01-01,10
+IE,IRL,Ireland,WDAIR,World Digital and AI Ranking,2025-01-01,11
+TW,TWN,Taiwan,WDAIR,World Digital and AI Ranking,2025-01-01,12
+NO,NOR,Norway,WDAIR,World Digital and AI Ranking,2025-01-01,13
+CN,CHN,China,WDAIR,World Digital and AI Ranking,2025-01-01,14
+DE,DEU,Germany,WDAIR,World Digital and AI Ranking,2025-01-01,15
+IS,ISL,Iceland,WDAIR,World Digital and AI Ranking,2025-01-01,16
+GB,GBR,UK,WDAIR,World Digital and AI Ranking,2025-01-01,17
+KR,KOR,South Korea,WDAIR,World Digital and AI Ranking,2025-01-01,18
+AU,AUS,Australia,WDAIR,World Digital and AI Ranking,2025-01-01,19
+SA,SAU,Saudi Arabia,WDAIR,World Digital and AI Ranking,2025-01-01,20
+LT,LTU,Lithuania,WDAIR,World Digital and AI Ranking,2025-01-01,21
+FR,FRA,France,WDAIR,World Digital and AI Ranking,2025-01-01,22
+AT,AUT,Austria,WDAIR,World Digital and AI Ranking,2025-01-01,23
+QA,QAT,Qatar,WDAIR,World Digital and AI Ranking,2025-01-01,24
+JP,JPN,Japan,WDAIR,World Digital and AI Ranking,2025-01-01,25
+EE,EST,Estonia,WDAIR,World Digital and AI Ranking,2025-01-01,26
+BE,BEL,Belgium,WDAIR,World Digital and AI Ranking,2025-01-01,27
+LU,LUX,Luxembourg,WDAIR,World Digital and AI Ranking,2025-01-01,28
+ES,ESP,Spain,WDAIR,World Digital and AI Ranking,2025-01-01,29
+NZ,NZL,New Zealand,WDAIR,World Digital and AI Ranking,2025-01-01,30
+CZ,CZE,Czechia,WDAIR,World Digital and AI Ranking,2025-01-01,31
+BH,BHR,Bahrain,WDAIR,World Digital and AI Ranking,2025-01-01,32
+IT,ITA,Italy,WDAIR,World Digital and AI Ranking,2025-01-01,33
+MY,MYS,Malaysia,WDAIR,World Digital and AI Ranking,2025-01-01,34
+PT,PRT,Portugal,WDAIR,World Digital and AI Ranking,2025-01-01,35
+LV,LVA,Latvia,WDAIR,World Digital and AI Ranking,2025-01-01,36
+KZ,KAZ,Kazakhstan,WDAIR,World Digital and AI Ranking,2025-01-01,37
+OM,OMN,Oman,WDAIR,World Digital and AI Ranking,2025-01-01,38
+IN,IND,India,WDAIR,World Digital and AI Ranking,2025-01-01,39
+TH,THA,Thailand,WDAIR,World Digital and AI Ranking,2025-01-01,40
+PR,PRI,Puerto Rico,WDAIR,World Digital and AI Ranking,2025-01-01,41
+CL,CHL,Chile,WDAIR,World Digital and AI Ranking,2025-01-01,42
+JO,JOR,Jordan,WDAIR,World Digital and AI Ranking,2025-01-01,43
+SI,SVN,Slovenia,WDAIR,World Digital and AI Ranking,2025-01-01,44
+ID,IDN,Indonesia,WDAIR,World Digital and AI Ranking,2025-01-01,45
+KW,KWT,Kuwait,WDAIR,World Digital and AI Ranking,2025-01-01,46
+GR,GRC,Greece,WDAIR,World Digital and AI Ranking,2025-01-01,47
+PL,POL,Poland,WDAIR,World Digital and AI Ranking,2025-01-01,48
+HU,HUN,Hungary,WDAIR,World Digital and AI Ranking,2025-01-01,49
+CY,CYP,Cyprus,WDAIR,World Digital and AI Ranking,2025-01-01,50
+RO,ROU,Romania,WDAIR,World Digital and AI Ranking,2025-01-01,51
+BR,BRA,Brazil,WDAIR,World Digital and AI Ranking,2025-01-01,52
+VN,VNM,Vietnam,WDAIR,World Digital and AI Ranking,2025-01-01,53
+HR,HRV,Croatia,WDAIR,World Digital and AI Ranking,2025-01-01,54
+AR,ARG,Argentina,WDAIR,World Digital and AI Ranking,2025-01-01,55
+PH,PHL,Philippines,WDAIR,World Digital and AI Ranking,2025-01-01,56
+MX,MEX,Mexico,WDAIR,World Digital and AI Ranking,2025-01-01,57
+CO,COL,Colombia,WDAIR,World Digital and AI Ranking,2025-01-01,58
+ZA,ZAF,South Africa,WDAIR,World Digital and AI Ranking,2025-01-01,59
+BG,BGR,Bulgaria,WDAIR,World Digital and AI Ranking,2025-01-01,60
+SK,SVK,Slovakia,WDAIR,World Digital and AI Ranking,2025-01-01,61
+BW,BWA,Botswana,WDAIR,World Digital and AI Ranking,2025-01-01,62
+TR,TUR,Turkey,WDAIR,World Digital and AI Ranking,2025-01-01,63
+GH,GHA,Ghana,WDAIR,World Digital and AI Ranking,2025-01-01,64
+KE,KEN,Kenya,WDAIR,World Digital and AI Ranking,2025-01-01,65
+PE,PER,Peru,WDAIR,World Digital and AI Ranking,2025-01-01,66
+NA,NAM,Namibia,WDAIR,World Digital and AI Ranking,2025-01-01,67
+MN,MNG,Mongolia,WDAIR,World Digital and AI Ranking,2025-01-01,68
+NG,NGA,Nigeria,WDAIR,World Digital and AI Ranking,2025-01-01,69
+VE,VEN,Venezuela,WDAIR,World Digital and AI Ranking,2025-01-01,70
+US,USA,US,WDAIR,World Digital and AI Ranking,2026-01-01,1
+SG,SGP,Singapore,WDAIR,World Digital and AI Ranking,2026-01-01,2
+NL,NLD,Netherlands,WDAIR,World Digital and AI Ranking,2026-01-01,3
+DK,DNK,Denmark,WDAIR,World Digital and AI Ranking,2026-01-01,4
+CA,CAN,Canada,WDAIR,World Digital and AI Ranking,2026-01-01,5
+SE,SWE,Sweden,WDAIR,World Digital and AI Ranking,2026-01-01,6
+CN,CHN,China,WDAIR,World Digital and AI Ranking,2026-01-01,7
+FI,FIN,Finland,WDAIR,World Digital and AI Ranking,2026-01-01,8
+CH,CHE,Switzerland,WDAIR,World Digital and AI Ranking,2026-01-01,9
+KR,KOR,South Korea,WDAIR,World Digital and AI Ranking,2026-01-01,10
+HK,HKG,Hong Kong,WDAIR,World Digital and AI Ranking,2026-01-01,11
+IE,IRL,Ireland,WDAIR,World Digital and AI Ranking,2026-01-01,12
+TW,TWN,Taiwan,WDAIR,World Digital and AI Ranking,2026-01-01,13
+NO,NOR,Norway,WDAIR,World Digital and AI Ranking,2026-01-01,14
+AE,ARE,United Arab Emirates,WDAIR,World Digital and AI Ranking,2026-01-01,15
+AU,AUS,Australia,WDAIR,World Digital and AI Ranking,2026-01-01,16
+GB,GBR,UK,WDAIR,World Digital and AI Ranking,2026-01-01,17
+DE,DEU,Germany,WDAIR,World Digital and AI Ranking,2026-01-01,18
+JP,JPN,Japan,WDAIR,World Digital and AI Ranking,2026-01-01,19
+SA,SAU,Saudi Arabia,WDAIR,World Digital and AI Ranking,2026-01-01,20
+FR,FRA,France,WDAIR,World Digital and AI Ranking,2026-01-01,21
+IS,ISL,Iceland,WDAIR,World Digital and AI Ranking,2026-01-01,22
+EE,EST,Estonia,WDAIR,World Digital and AI Ranking,2026-01-01,23
+AT,AUT,Austria,WDAIR,World Digital and AI Ranking,2026-01-01,24
+LT,LTU,Lithuania,WDAIR,World Digital and AI Ranking,2026-01-01,25
+NZ,NZL,New Zealand,WDAIR,World Digital and AI Ranking,2026-01-01,26
+MY,MYS,Malaysia,WDAIR,World Digital and AI Ranking,2026-01-01,27
+ES,ESP,Spain,WDAIR,World Digital and AI Ranking,2026-01-01,28
+BE,BEL,Belgium,WDAIR,World Digital and AI Ranking,2026-01-01,29
+QA,QAT,Qatar,WDAIR,World Digital and AI Ranking,2026-01-01,30
+LV,LVA,Latvia,WDAIR,World Digital and AI Ranking,2026-01-01,31
+LU,LUX,Luxembourg,WDAIR,World Digital and AI Ranking,2026-01-01,32
+BH,BHR,Bahrain,WDAIR,World Digital and AI Ranking,2026-01-01,33
+PL,POL,Poland,WDAIR,World Digital and AI Ranking,2026-01-01,34
+IT,ITA,Italy,WDAIR,World Digital and AI Ranking,2026-01-01,35
+OM,OMN,Oman,WDAIR,World Digital and AI Ranking,2026-01-01,36
+VN,VNM,Vietnam,WDAIR,World Digital and AI Ranking,2026-01-01,37
+CZ,CZE,Czechia,WDAIR,World Digital and AI Ranking,2026-01-01,38
+PT,PRT,Portugal,WDAIR,World Digital and AI Ranking,2026-01-01,39
+JO,JOR,Jordan,WDAIR,World Digital and AI Ranking,2026-01-01,40
+KZ,KAZ,Kazakhstan,WDAIR,World Digital and AI Ranking,2026-01-01,41
+SI,SVN,Slovenia,WDAIR,World Digital and AI Ranking,2026-01-01,42
+TH,THA,Thailand,WDAIR,World Digital and AI Ranking,2026-01-01,43
+PR,PRI,Puerto Rico,WDAIR,World Digital and AI Ranking,2026-01-01,44
+CL,CHL,Chile,WDAIR,World Digital and AI Ranking,2026-01-01,45
+IN,IND,India,WDAIR,World Digital and AI Ranking,2026-01-01,46
+ID,IDN,Indonesia,WDAIR,World Digital and AI Ranking,2026-01-01,47
+CY,CYP,Cyprus,WDAIR,World Digital and AI Ranking,2026-01-01,48
+KW,KWT,Kuwait,WDAIR,World Digital and AI Ranking,2026-01-01,49
+GR,GRC,Greece,WDAIR,World Digital and AI Ranking,2026-01-01,50
+HU,HUN,Hungary,WDAIR,World Digital and AI Ranking,2026-01-01,51
+HR,HRV,Croatia,WDAIR,World Digital and AI Ranking,2026-01-01,52
+PH,PHL,Philippines,WDAIR,World Digital and AI Ranking,2026-01-01,53
+BR,BRA,Brazil,WDAIR,World Digital and AI Ranking,2026-01-01,54
+ZA,ZAF,South Africa,WDAIR,World Digital and AI Ranking,2026-01-01,55
+TR,TUR,Turkey,WDAIR,World Digital and AI Ranking,2026-01-01,56
+SK,SVK,Slovakia,WDAIR,World Digital and AI Ranking,2026-01-01,57
+AR,ARG,Argentina,WDAIR,World Digital and AI Ranking,2026-01-01,58
+KE,KEN,Kenya,WDAIR,World Digital and AI Ranking,2026-01-01,59
+BG,BGR,Bulgaria,WDAIR,World Digital and AI Ranking,2026-01-01,60
+RO,ROU,Romania,WDAIR,World Digital and AI Ranking,2026-01-01,61
+CO,COL,Colombia,WDAIR,World Digital and AI Ranking,2026-01-01,62
+MX,MEX,Mexico,WDAIR,World Digital and AI Ranking,2026-01-01,63
+GH,GHA,Ghana,WDAIR,World Digital and AI Ranking,2026-01-01,64
+PE,PER,Peru,WDAIR,World Digital and AI Ranking,2026-01-01,65
+BW,BWA,Botswana,WDAIR,World Digital and AI Ranking,2026-01-01,66
+MN,MNG,Mongolia,WDAIR,World Digital and AI Ranking,2026-01-01,67
+NG,NGA,Nigeria,WDAIR,World Digital and AI Ranking,2026-01-01,68
+NA,NAM,Namibia,WDAIR,World Digital and AI Ranking,2026-01-01,69
+VE,VEN,Venezuela,WDAIR,World Digital and AI Ranking,2026-01-01,70
