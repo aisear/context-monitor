@@ -45,7 +45,7 @@ const df_gii_filtered = df_gii.filter((d) => countries.includes(d.iso3));
 
 <div style="background: rgb(6, 247, 218) no-repeat padding-box; min-height: 110px; max-width: 100%; padding-left: 40px; padding-top: 5px; padding-bottom: 5px;  margin-left: -48px; margin-top: -31px;">
 
-# Innovation Ecosystem Monitor
+<h1 style="margin-bottom: 0.25rem;">Innovation Ecosystem Monitor</h1>
 
 <small><small style="display: block; text-align: left;">Last changes: 4. December 2026</small></small>
 

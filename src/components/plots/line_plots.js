@@ -16,6 +16,9 @@ export function line_oecd(
   download_link = undefined,
 ) {
   const pct = percent ? " %" : "";
+  // OECD series sometimes carry a non-numeric sentinel (e.g. the literal
+  // string "NA") for missing observations instead of omitting the row.
+  const fmt = (v, d) => (typeof v === "number" ? v.toFixed(d) : "–");
   const label =
     data[0].var_axis === undefined ?
       data[0].unit_name === undefined ?
@@ -70,7 +73,8 @@ export function line_oecd(
           title: (d) =>
             `${
               d.country
-            } (${d.year_date.getFullYear()}):\n${d.obs_value.toFixed(
+            } (${d.year_date.getFullYear()}):\n${fmt(
+              d.obs_value,
               decimals,
             )}${pct}`,
           strokeWidth: 0,
@@ -87,9 +91,9 @@ export function line_oecd(
               wrap ?
                 (d) =>
                   d.year_date.getFullYear() < endYear ?
-                    `${d.country}\n(${d.obs_value.toFixed(decimals)}${pct})`
-                  : `${d.country} (${d.obs_value.toFixed(1)} %)`
-              : (d) => `${d.country} (${d.obs_value.toFixed(decimals)}${pct})`,
+                    `${d.country}\n(${fmt(d.obs_value, decimals)}${pct})`
+                  : `${d.country} (${fmt(d.obs_value, 1)} %)`
+              : (d) => `${d.country} (${fmt(d.obs_value, decimals)}${pct})`,
             dx: 15, // Offset to the right
             dy: 0, // Vertical adjustment,
             textAnchor: "start",
