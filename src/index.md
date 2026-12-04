@@ -43,11 +43,11 @@ const df_gii = await FileAttachment("data/gii_2021_2026_score.csv").csv({
 const df_gii_filtered = df_gii.filter((d) => countries.includes(d.iso3));
 ```
 
-<div style="background: transparent linear-gradient(284deg, #AFBDFA 0%, #FE8776 100%) no-repeat padding-box; height: 60px; width: 650px; padding-left: 48px; padding-top: 1px; padding-bottom: 60px;  margin-left: -48px; margin-top: -31px;">
+<div style="background: rgb(6, 247, 218) no-repeat padding-box; min-height: 110px; max-width: 100%; padding-left: 40px; padding-top: 5px; padding-bottom: 5px;  margin-left: -48px; margin-top: -31px;">
 
 # Innovation Ecosystem Monitor
 
-<small><small style="display: block; text-align: right;">Last changes: 10. November 2026</small></small>
+<small><small style="display: block; text-align: left;">Last changes: 4. December 2026</small></small>
 
 </div>
 
@@ -73,7 +73,7 @@ display(
     df_ranking,
     ["EIS", "GII"],
     true,
-    html`Sources: WIPO (2024), European Commission (2025)`,
+    html`Sources: WIPO (2026), European Commission (2026)`,
   ),
 );
 // display(plot_rank(df_ranking, domain_rank_gii, ["EIS", "GII", "EIQ"],"Sources: WIPO (2024), European Commission (2024) & Economist Impact (2023)", true))
@@ -117,14 +117,14 @@ Both indices highlight similar strengths: exceptional scientific output and exce
 
 The weaknesses are more varied, from limited government support to low foreign direct investment and trade impacts. One very notable difference: high-tech imports. The EIS treats them as a vulnerability, signalling dependence on critical supplies. The GII sees them positively, as a sign of economic complexity and ability to absorb foreign knowledge. Both views have their raison d'être. Which matters more depends on how open the global economy remains.
 
-|                | European Innovation Scoreboard (2026)                                                                                                                    | Global Innovation Index (2026)                                                 |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| **Strengths**  | [Public-private co-publications](d_ktt#public-private-co-publications)<br>_Innovation linkages_                                                          | Intellectual property payments, % total trade<br>_Knowledge absorption_        |
-|                | International scientific co-publications<br>_Attractive research systems_                                                                                | PCT patents by inventor origin/bn PPP$ GDP<br>_Knowledge creation_             |
-|                | Foreign doctorate students as a share of all doct. stud.<br>_Attractive research systems_                                                                | High-tech manufacturing, %<br>_Knowledge impact_                               |
-| **Weaknesses** | [Direct & indirect government support of business R&D](a_rnd#business-expenditure-on-r-and-d-berd-financed-by-government)<br>_Finance and support_       | FDI net inflows, % GDP<br>_Knowledge absorption_                               |
-|                | High-tech imports from outside the EU<br>_Trade impacts_                                                                                                 | High-tech imports, % total trade<br>_Knowledge absorption_                     |
-|                | [Exports of medium and high-tech products](e_snd#exports-of-medium-and-high-technology-products-as-a-share-of-total-products-exports)<br>_Trade impacts_ | Labor productivity growth, %<br>_Knowledge impact_                             |
+|                | European Innovation Scoreboard (2026)                                                                                                                    | Global Innovation Index (2026)                                          |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Strengths**  | [Public-private co-publications](d_ktt#public-private-co-publications)<br>_Innovation linkages_                                                          | Intellectual property payments, % total trade<br>_Knowledge absorption_ |
+|                | International scientific co-publications<br>_Attractive research systems_                                                                                | PCT patents by inventor origin/bn PPP$ GDP<br>_Knowledge creation_      |
+|                | Foreign doctorate students as a share of all doct. stud.<br>_Attractive research systems_                                                                | High-tech manufacturing, %<br>_Knowledge impact_                        |
+| **Weaknesses** | [Direct & indirect government support of business R&D](a_rnd#business-expenditure-on-r-and-d-berd-financed-by-government)<br>_Finance and support_       | FDI net inflows, % GDP<br>_Knowledge absorption_                        |
+|                | High-tech imports from outside the EU<br>_Trade impacts_                                                                                                 | High-tech imports, % total trade<br>_Knowledge absorption_              |
+|                | [Exports of medium and high-tech products](e_snd#exports-of-medium-and-high-technology-products-as-a-share-of-total-products-exports)<br>_Trade impacts_ | Labor productivity growth, %<br>_Knowledge impact_                      |
 
 <details>
 <summary><small>Additional info: Strong increases an decreases</small></summary>
@@ -134,7 +134,7 @@ The weaknesses are more varied, from limited government support to low foreign d
 | **↗ Strong<br>increases** | High-speed internet access<br>_Digitalisation_                                                                                                                                       | Applied tariff rate, weighted avg., %<br>_Trade, diversification and market scale_ |
 |                           | [Sales of new-to-market and new-to-firm innovations](c_inno#sales-of-new-to-market-and-new-to-enterprise-innovations-as-a-percentage-of-turnover) <br>_Sales and employment impacts_ | Gross capital formation, % GDP<br>_General infrastructure_                         |
 |                           | Population involved in lifelong learning<br>_Human resources_                                                                                                                        | Industrial designs by origin/bn $ GDP<br>_Intangible assets_                       |
-| **↘ Strong<br>decreases** | Exports of medium and high-tech products<br>_Trade impacts_                                                                                                                        | FDI net inflows, % GDP<br>_Knowledge absorption_                                   |
+| **↘ Strong<br>decreases** | Exports of medium and high-tech products<br>_Trade impacts_                                                                                                                          | FDI net inflows, % GDP<br>_Knowledge absorption_                                   |
 |                           | Design applications<br>_Intellectual assets_                                                                                                                                         | ICT services imports, % total trade<br>_Knowledge absorption_                      |
 |                           | Employment in innovative enterprises<br>_Sales and employment impacts_                                                                                                               | ICT use<br>_Information and communication technologies (ICTs)_                     |
 
