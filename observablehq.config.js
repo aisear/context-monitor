@@ -24,11 +24,48 @@ export default {
   // all pages will be listed in alphabetical order. Listing pages explicitly
   // lets you organize them into sections and have unlisted pages.
   pages: [
-    { name: "Research and Development", path: "/a_rnd" },
-    { name: "Entrepreneurship and Start-ups", path: "/b_ens" },
-    { name: "Innovation Activities", path: "/c_inno" },
-    { name: "Knowledge and Technology Transfer", path: "/d_ktt" },
-    { name: "Sustainability and High-value Exports", path: "/e_snd" },
+    {
+      name: "Research & Development (R&D)",
+      path: "/a_rnd",
+      pages: [
+        { name: "R&D Expenditure: Switzerland ranks in the middle with a focus on basic and applied research", path: "/a_rnd#r-and-d-expenditure-switzerland-ranks-in-the-middle-with-a-focus-on-basic-and-applied-research" },
+        { name: "R&D Funding: The Swiss government invest a great deal in R&D, but not directly through companies", path: "/a_rnd#r-and-d-funding-the-swiss-government-invest-a-great-deal-in-r-and-d-but-not-directly-through-companies" },
+        { name: "R&D Personnel: Switzerland has high and rising share", path: "/a_rnd#r-and-d-personnel-switzerland-has-high-and-rising-share" },
+      ],
+    },
+    {
+      name: "Entrepreneurship and Start-ups",
+      path: "/b_ens",
+      pages: [
+        { name: "Venture capital: Top in Europe, but not beyond", path: "/b_ens#venture-capital-top-in-europe-but-not-beyond" },
+        { name: "Entrepreneurs: Top in terms of founders", path: "/b_ens#entrepreneurs-top-in-terms-of-founders" },
+        { name: "Unicorns and Exits: The ecosystem turns start-ups into successful outcomes", path: "/b_ens#unicorns-and-exits-the-ecosystem-turns-start-ups-into-successful-outcomes" },
+      ],
+    },
+    {
+      name: "Innovation Activities",
+      path: "/c_inno",
+      pages: [
+        { name: "The Swiss innovation landscape: Robust, but facing challenges", path: "/c_inno#the-swiss-innovation-landscape-robust-but-facing-challenges" },
+        { name: "The international innovation landscape: Divergence in R&D, convergence in product innovations", path: "/c_inno#the-international-innovation-landscape-divergence-in-r-and-d-convergence-in-product-innovations" },
+      ],
+    },
+    {
+      name: "Patents and Knowledge Transfer",
+      path: "/d_ktt",
+      pages: [
+        { name: "Patent output: High, but declining share", path: "/d_ktt#patent-output-high-but-declining-share" },
+        { name: "Knowledge and Technology Transfer: One of Switzerland's key strengths", path: "/d_ktt#knowledge-and-technology-transfer-one-of-switzerlands-key-strengths" },
+      ],
+    },
+    {
+      name: "Sustainability and Exports",
+      path: "/e_snd",
+      pages: [
+        { name: "Sustainability: Switzerland turns resources efficiently into value", path: "/e_snd#sustainability-switzerland-turns-resources-efficiently-into-value" },
+        { name: "Exports: Switzerland specialises in high-tech", path: "/e_snd#exports-switzerland-specialises-in-high-tech" },
+      ],
+    },
   ],
 
   // Content to add to the head of the page, e.g. for a favicon:
