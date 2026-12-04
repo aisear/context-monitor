@@ -44,25 +44,25 @@ const df_gerd = filter_oecd_data(
   df_oecd_msti,
   "PT_B1GQ",
   "G",
-  countries
+  countries,
 ).filter((d) => d.iso3 !== "GBR");
 const df_gerd_gov = filter_oecd_data(
   df_oecd_msti,
   "PT_B1GQ",
   "G_FG",
-  countries
+  countries,
 );
 const df_berd_gov = filter_oecd_data(
   df_oecd_msti,
   "PT_BERD",
   "B_FG",
-  countries
+  countries,
 );
 const df_rnd_personnel = filter_oecd_data(
   df_oecd_msti,
   "10P3EMP",
   "T_TT",
-  countries
+  countries,
 );
 const df_gbard_tax = df_gtard
   .filter((d) => countries.includes(d.iso3))
@@ -74,8 +74,8 @@ const df_gerd_type = aq
         ["B", "GV", "H"].includes(d.measure) &&
         d.unit === "PT_B1GQ" &&
         countries.includes(d.iso3) &&
-        [2023].includes(d.year)
-    )
+        [2023].includes(d.year),
+    ),
   )
   .groupby("country")
   .derive({
@@ -104,20 +104,17 @@ const df_gerd_type3 = aq
         ["G_FA", "G_FON", "G_FG", "G_FB"].includes(d.measure) &&
         d.unit === "PT_B1GQ" &&
         ((countries.includes(d.iso3) && [2023].includes(d.year)) ||
-          (["ISR"].includes(d.iso3) && [2021].includes(d.year)))
-    )
+          (["ISR"].includes(d.iso3) && [2021].includes(d.year))),
+    ),
   )
   .groupby("country")
   .derive({
     country_total: (d) => aq.op.sum(d.obs_value),
     measure_name: (d) =>
-      d.measure === "G_FA"
-        ? "Rest of the world"
-        : d.measure === "G_FB"
-        ? "Business sector"
-        : d.measure === "G_FG"
-        ? "Government"
-        : "Higher Education and PNP sectors",
+      d.measure === "G_FA" ? "Rest of the world"
+      : d.measure === "G_FB" ? "Business sector"
+      : d.measure === "G_FG" ? "Government"
+      : "Higher Education and PNP sectors",
   })
   .ungroup()
   .derive({
@@ -141,13 +138,13 @@ const df_ch_gerd = df_oecd_msti.filter(
     ["B", "GV", "H"].includes(d.measure) &&
     d.unit === "PT_B1GQ" &&
     ["CHE"].includes(d.iso3) &&
-    [2023, 2021, 2019].includes(d.year)
+    [2023, 2021, 2019].includes(d.year),
 );
 ```
 
 # Research & Development (R&D)
 
-## Funding and expenditure on R&D in Switzerland by sector in 2023
+### Funding and expenditure on R&D in Switzerland by sector in 2023
 
 In Switzerland, as in most countries, the majority of R&D funding originates from and flows to business enterprises. However, Switzerland has a comparatively high outflow of R&D funding abroad and a comparatively low inflow. The high outflow of R&D funding is likely due to the strong presence of multinational firms, and among them the very R&D-active pharmaceutical companies.
 
@@ -165,7 +162,7 @@ In the following, we look in more detail at R&D funding from two perspectives:
 - [R&D Expenditure: Who performs the R&D?](#r-and-d-expenditure)
 - [R&D Funding: Who finances the R&D?](#r-and-d-funding)
 
-## R&D Expenditure
+## R&D Expenditure: Switzerland ranks in the middle with a focus on basic and applied research
 
 ### Gross Domestic Expenditure on Research and Development (GERD) in % of GDP 2018–2023
 
@@ -181,8 +178,8 @@ display(
     "https://oe.cd/msti",
     2,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 
@@ -223,7 +220,7 @@ display(bar_stacked_x(rnd_type));
 
 <a href="./images/rnd-activities-by-type-live.png" download="rnd-activities-by-type.png">⤓ Download image</a>
 
-## R&D Funding
+## R&D Funding: The Swiss government invest a great deal in R&D, but not directly through companies
 
 ### GERD financed by sector in % of GDP 2023
 
@@ -238,8 +235,8 @@ const normalizeSecond = view(
     Inputs.toggle({
       label: "Normalized to 100%",
     }),
-    normalizeInput // Bind to the input element, not the view
-  )
+    normalizeInput, // Bind to the input element, not the view
+  ),
 );
 ```
 
@@ -263,8 +260,8 @@ display(
     "https://oe.cd/msti",
     1,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 
@@ -286,8 +283,8 @@ display(
     "https://oe.cd/msti",
     1,
     true,
-    true
-  )
+    true,
+  ),
 );
 // title: 'Business expenditure on R&D (BERD) financed by government'
 ```
@@ -310,7 +307,7 @@ display(
   </details>
 </div>
 
-## R&D Personnel
+## R&D Personnel: Switzerland has high and rising share
 
 The share of personnel employed in R&D has increased over the years. ${colorLegend("CHE")} is no exception and its trend has continued as well in 2023 with 18.2 R&D personnel per 1'000 employment.
 
@@ -324,8 +321,8 @@ display(
     "https://oe.cd/msti",
     1,
     false,
-    true
-  )
+    true,
+  ),
 );
 // title: 'R&D personnel per 1\'000 employment',
 ```

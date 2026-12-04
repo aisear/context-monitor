@@ -27,7 +27,7 @@ const df_co2_prod = filter_oecd_data(
   df_oecd_gg,
   "USD_CO2",
   "CO2_PBPROD",
-  countries
+  countries,
 );
 const df_r_prod = filter_oecd_data(df_oecd_gg, "USD_KG", "DMC_PROD", countries); // const df_r2_prod= df_eis.filter(
 //   (d) =>
@@ -40,7 +40,7 @@ const df_r_prod = filter_oecd_data(df_oecd_gg, "USD_KG", "DMC_PROD", countries);
 //       .sort((a, b) => a.zIndex - b.zIndex)
 const df_htex = df_ht
   .filter(
-    (d) => countries.includes(d.iso3) & (d.year_date > new Date("2016-01-01"))
+    (d) => countries.includes(d.iso3) & (d.year_date > new Date("2016-01-01")),
   )
   .map((d) => ({
     ...d,
@@ -67,9 +67,11 @@ const df_serv = df_eis_2017
   .sort((a, b) => a.zIndex - b.zIndex);
 ```
 
-# Sustainability
+# Sustainability and Exports
 
-## Resource and production-based CO&sup2; productivity
+## Sustainability: Switzerland turns resources efficiently into value
+
+### Resource productivity
 
 ${colorLegend("CHE")}'s economy performs well on resource and production-based CO&sup2; productivity. It is becoming more efficient and ranks among the leaders of its innovation peers.
 
@@ -86,12 +88,14 @@ display(
     "https://data-explorer.oecd.org/vis?df[ds]=DisseminateFinalDMZ&df[id]=DSD_GG%40DF_GREEN_GROWTH&df[ag]=OECD.ENV.EPI&dq=....&pd=%2C&to[TIME_PERIOD]=false",
     1,
     false,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/resource-productivity-live.png" download="resource-productivity.png">⤓ Download image</a>
+
+### Production-based CO² productivity
 
 Production-based CO&sup2; productivity tries to measure how efficiently an economy is generating value while limiting CO&sup2; emissions. ${colorLegend("CHE")}'s strong performance likely reflects its specialization in high-value goods and services, combined with its comparatively low-carbon energy mix.
 
@@ -105,16 +109,16 @@ display(
     "https://data-explorer.oecd.org/vis?df[ds]=DisseminateFinalDMZ&df[id]=DSD_GG%40DF_GREEN_GROWTH&df[ag]=OECD.ENV.EPI&dq=....&pd=%2C&to[TIME_PERIOD]=false",
     1,
     false,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/co2-productivity-live.png" download="co2-productivity.png">⤓ Download image</a>
 
-# High-value Exports
+## Exports: Switzerland specialises in high-tech
 
-## Exports of high technology products as a share of total products exports
+### Exports of high technology products as a share of total products exports
 
 ${colorLegend("CHE")} has very high share of high-tech exports. The pharmaceuticals industry is likely the most important factor for Switzerland's top position, next to the other sub-sectors included in the definition (computer, electronic and optical products as well as air, spacecraft and related machinery).
 
@@ -128,14 +132,14 @@ display(
     "https://data.europa.eu/data/datasets/vfajyjoirq3icsstf1zw?locale=en",
     0,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/hightech-exports-live.png" download="hightech-exports.png">⤓ Download image</a>
 
-## Exports of medium and high technology products as a share of total products exports
+### Exports of medium and high technology products as a share of total products exports
 
 ${colorLegend("CHE")} performs markedly worse than competitors like ${colorLegend("KOR")} or ${colorLegend("SWE")} when the scope is widened to medium and high-tech exports. This is compounded by a steady decline in its relative performance since 2019. Medium-tech exports typically include chemical products, machinery, and medical and dental instruments.
 
@@ -151,12 +155,14 @@ display(
     "https://research-and-innovation.ec.europa.eu/statistics/performance-indicators/european-innovation-scoreboard_en",
     0,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/medium-hightech-exports-live.png" download="medium-hightech-exports.png">⤓ Download image</a>
+
+### Proportion of medium and high-tech industry value added in total value added
 
 Another indication that the results are indeed skewed is that the share of medium- and high-tech manufacturing value added is comparatively high. ${colorLegend("CHE")} has an 8 percentage point higher proportion of medium- and high-tech manufacturing value added than ${colorLegend("KOR")}, which leads in terms of export share shown above.
 
@@ -164,7 +170,7 @@ Another indication that the results are indeed skewed is that the share of mediu
 display(
   line_oecd(
     df_mht_unido.filter(
-      (d) => countries.includes(d.iso3) && d.measure == "NV_IND_TECH"
+      (d) => countries.includes(d.iso3) && d.measure == "NV_IND_TECH",
     ),
     "",
     false,
@@ -172,14 +178,14 @@ display(
     "https://stat.unido.org/data/download?dataset=sdg",
     0,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/medium-hightech-manufacturing-live.png" download="medium-hightech-manufacturing.png">⤓ Download image</a>
 
-## Knowledge-intensive services exports
+### Knowledge-intensive services exports
 
 Similarly, it is notable that ${colorLegend("CHE")}'s share of knowledge-intensive services (KIS), as a percentage of total service exports, has become comparatively low. The KIS definition includes predictable areas—such as insurance, financial services, intellectual property charges, and IT—but also less obvious ones, including sea, air, and space transport. Remarkably, the United States, despite its domineering tech and software sector, sits at the lower end of this same spectrum.
 
@@ -193,8 +199,8 @@ display(
     "https://research-and-innovation.ec.europa.eu/statistics/performance-indicators/european-innovation-scoreboard_en",
     0,
     true,
-    true
-  )
+    true,
+  ),
 );
 ```
 

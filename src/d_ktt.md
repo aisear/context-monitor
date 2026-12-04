@@ -1,5 +1,5 @@
 ---
-title: Knowledge and Technology Transfer
+title: Patents and Knowledge Transfer
 style: styles.css
 ---
 
@@ -19,7 +19,7 @@ const df_eis = await FileAttachment("data/eis_raw_data_2026.csv").csv({
   typed: true,
 });
 
-const df_eis_2017 = df_eis.filter((d) => d.year_date >= new Date("2017-01-01"));
+const df_eis_2017 = df_eis.filter((d) => d.year_date >= new Date("2016-01-01"));
 
 const df_switt = await FileAttachment("data/switt_startup_2024.csv").csv({
   typed: true,
@@ -41,9 +41,11 @@ const df_ppcp = df_eis_2017
   .sort((a, b) => a.zIndex - b.zIndex);
 ```
 
-# Knowledge and Technology Transfer
+# Patents and Knowledge Transfer
 
-## PCT patent applications per billion GDP (in PPS)
+## Patent output: High, but declining share
+
+### PCT patent applications per billion GDP (in PPS)
 
 ${colorLegend("CHE")} is still well-positioned and but not longer among the top 3 its innovation peers in terms of PCT patent applications per billion GDP. This holds true as well if we look at patents per capita.
 
@@ -59,14 +61,16 @@ display(
     "",
     1,
     false,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/pct-patents-live.png" download="pct-patents.png">⤓ Download image</a>
 
-## Public-private co-publications
+## Knowledge and Technology Transfer: One of Switzerland's key strengths
+
+### Public-private co-publications
 
 One of the strengths in the international comparison are ${colorLegend("CHE")}'s public-private co-publications. Only ${colorLegend("DNK")} can keep pace. The Innosuisse monitoring data shows that Innovation projects with implementation partner make their contribution to this knowledge transfer between research and business (54 % report a co-publication as one result of their innovation project).
 
@@ -80,16 +84,16 @@ display(
     "",
     0,
     false,
-    true
-  )
+    true,
+  ),
 );
 ```
 
 <a href="./images/public-private-copubs-live.png" download="public-private-copubs.png">⤓ Download image</a>
 
-## Start-ups from Swiss public research organisations
+### Start-ups from Swiss public research organisations
 
-Universities and other public research organisations have become an important driver of start-up growth in Switzerland. The decline in recent years both in total <span style="border-bottom: solid 2px #0571b0;">start-ups</span> and more pronounced in <span style="border-bottom: solid 2px #06F7DA;">spin-offs (start-ups with a formal licence of IP)</span> has been halted in 2023 with a new record of founded start-ups and slightly higher number of spin-offs.
+Universities and other public research organisations have become an important driver of start-up growth in Switzerland. The decline in recent years both in total <span style="border-bottom: solid 2px #0571b0;">start-ups</span> and more pronounced in <span style="border-bottom: solid 2px #06F7DA;">spin-offs (start-ups with a formal licence of IP)</span> has been reversed with a new record of founded start-ups in 2023 and rising share of spin-offs.
 
 ```js
 display(bar_stacked_y(df_switt, "swiTT", "https://switt.ch/switt-reports"));
