@@ -1,4 +1,21 @@
 // See https://observablehq.com/framework/config for documentation.
+
+import { palette } from "./src/components/utils/palette.js";
+
+// CSS custom properties generated from the shared palette (single source of
+// truth in src/components/utils/colors.js). styles.css must not redefine these.
+const paletteVars = `:root{
+  --color-accent: ${palette.accent};
+  --color-accent-ink: ${palette.accentInk};
+  --color-primary-600: ${palette.primaryLink};
+  --color-primary-800: ${palette.primaryHover};
+  --color-background: ${palette.background};
+  --color-positive: ${palette.accent};
+  --color-negative: ${palette.hueN2[1]};
+  --color-neutral-b: ${palette.div2[1]};
+${palette.cat.map((c, i) => `  --color-cat-${i + 1}: ${c};`).join("\n")}
+}`;
+
 export default {
   // The app's title; used in the sidebar and webpage titles.
   title: "Innovation Ecosystem",
@@ -15,7 +32,10 @@ export default {
   ],
 
   // Content to add to the head of the page, e.g. for a favicon:
-  head: '<link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">',
+  head() {
+    return '<link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">'
+      + `<style>${paletteVars}</style>`;
+  },
 
   // The path to the source root.
   root: "src",
