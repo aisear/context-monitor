@@ -29,3 +29,8 @@ npm-debug.log*
 # Environment variables (if you add any later)
 .env
 .env.local
+
+# AI
+docs/
+.superpowers/
+.claude/
