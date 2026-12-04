@@ -215,7 +215,9 @@ display(
 );
 ```
 
-## Entrepreneurs: Top in terms of founders
+<a href="./images/ecosystem-valuation-gdp-live.png" download="ecosystem-valuation-gdp.png">⤓ Download image</a>
+
+## Entrepreneurship: Top in terms of founders
 
 ### Founders per million population
 
@@ -231,6 +233,8 @@ display(
   ),
 );
 ```
+
+<a href="./images/founders-per-million-live.png" download="founders-per-million.png">⤓ Download image</a>
 
 ### Total early-stage entrepreneurial activity (TEA)
 
@@ -274,6 +278,8 @@ display(
 );
 ```
 
+<a href="./images/unicorns-per-million-live.png" download="unicorns-per-million.png">⤓ Download image</a>
+
 ### Exits per million population
 
 ${colorLegend("CHE")}'s number of startup exits per million population (acquisitions and other liquidity events tracked by Dealroom) compares favourably with its innovation peers. However, it should be noted that the median value of funding rounds in Switzerland is lower than in most other countries.
@@ -292,6 +298,8 @@ display(
   ),
 );
 ```
+
+<a href="./images/exits-per-million-live.png" download="exits-per-million.png">⤓ Download image</a>
 
 <!-- ### Swiss unicorn companies
 

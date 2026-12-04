@@ -19,7 +19,11 @@ import {
 } from "./components/plots/bar_stacked_y.js";
 import { bar_stacked_x } from "./components/plots/bar_stacked_x.js";
 import { rnd_ch_sankey } from "./components/plots/sankey.js";
-import { bar_x, bar_x_unicorn } from "./components/plots/bar_x.js";
+import {
+  bar_x,
+  bar_x_country,
+  bar_x_unicorn,
+} from "./components/plots/bar_x.js";
 import { arrow_unicorns } from "./components/plots/arrow_y.js";
 import { country_iso3, iso3_country } from "./components/utils/countries.js";
 import {
@@ -132,7 +136,8 @@ const df_gerd_type1 = df_gerd_type.objects();
 const domain1 = df_gerd_type
   .filter((d) => d.measure === "B")
   .orderby("measure_name", "share")
-  .array("country");
+  .array("iso3")
+  .map((iso3) => iso3_country.get(iso3));
 const order1 = df_gerd_type
   .groupby("measure_name")
   .count()
@@ -167,7 +172,8 @@ const df_gerd_type2 = df_gerd_type3.objects();
 const domain2 = df_gerd_type3
   .filter((d) => d.measure === "G_FB")
   .orderby("measure_name", "share")
-  .array("country");
+  .array("iso3")
+  .map((iso3) => iso3_country.get(iso3));
 const order2 = df_gerd_type3
   .groupby("measure_name")
   .count()
@@ -253,6 +259,55 @@ const df_ug = df_unicorns_country
       gdp_unicorn: unicorn.unicorns / (gdpRecord.gdp / 133000),
     };
   });
+
+// European Commission Start-up and Scale-up Scoreboard (ESS).
+// The source uses EU statistical country codes (e.g. "UK", "EL") rather
+// than ISO3, so only the codes relevant to our comparison set are mapped;
+// anything else resolves to undefined and is dropped by the countries
+// filter below.
+const iso2_to_iso3_ess = new Map([
+  ["CH", "CHE"],
+  ["SE", "SWE"],
+  ["US", "USA"],
+  ["KR", "KOR"],
+  ["UK", "GBR"],
+  ["NL", "NLD"],
+  ["FI", "FIN"],
+  ["DK", "DNK"],
+  ["CN", "CHN"],
+  ["IL", "ISR"],
+  ["SG", "SGP"],
+]);
+const df_ess_raw = await FileAttachment("data/df_ec_ESS.csv").csv({
+  typed: true,
+});
+function ess_indicator(indicator_name) {
+  return df_ess_raw
+    .filter(
+      (d) => d["Indicator name"] === indicator_name && d["Raw data"] !== "NA",
+    )
+    .map((d) => {
+      const iso3 = iso2_to_iso3_ess.get(d["Country code"]);
+      return {
+        iso3,
+        country: iso3_country.get(iso3) ?? d["Country"],
+        year_date: new Date(String(d["Year"])),
+        obs_value: d["Raw data"],
+        var_axis: indicator_name,
+      };
+    })
+    .filter((d) => countries.includes(d.iso3));
+}
+const df_ess_founders = ess_indicator(
+  "Number of founders per million population",
+);
+const df_ess_valuations_gdp = ess_indicator(
+  "Total valuations of the ecosystems in the country as a share of GDP",
+);
+const df_ess_exits = ess_indicator("Number of exits per million population");
+const df_ess_unicorns = ess_indicator(
+  "Number of unicorns per million population",
+);
 
 // Innovation Activities data
 const df_oecd_mfp = await FileAttachment("./data/df_oecd_mfp.csv").csv({
@@ -416,11 +471,35 @@ ${display(line_oecd(df_vc,"VC investments in % of GDP",false,"OECD Venture Capit
 </figure>
 <a href="./images/venture-capital-gdp-live.png" download="venture-capital-gdp.png">⤓ Download image</a>
 
+<figure id="ecosystem-valuation-gdp-figure">
+<h2>Startup Ecosystem Valuation as a Share of GDP</h2>
+${display(line_oecd(df_ess_valuations_gdp,"",false,"European Commission - Start-up and Scale-up Scoreboard, Dealroom","https://projects.research-and-innovation.ec.europa.eu/en/statistics/performance-indicators/european-startup-scaleup-scoreboard#/", 1, true, true))}
+</figure>
+<a href="./images/ecosystem-valuation-gdp-live.png" download="ecosystem-valuation-gdp.png">⤓ Download image</a>
+
+<figure id="founders-per-million-figure">
+<h2>Startup Founders per Million Population</h2>
+${display(bar_x_country(df_ess_founders, 1, "European Commission - Start-up and Scale-up Scoreboard, Dealroom", "https://projects.research-and-innovation.ec.europa.eu/en/statistics/performance-indicators/european-startup-scaleup-scoreboard#/"))}
+</figure>
+<a href="./images/founders-per-million-live.png" download="founders-per-million.png">⤓ Download image</a>
+
 <figure id="entrepreneurial-activity-tea-figure">
 <h2>Total Entrepreneurial Activity Rate (TEA) among 18-64 Population, 2018–2024</h2>
 ${display(line_oecd(df_tea,"Share of 18-64 population who are either a nascent entrepreneur or owner-manager of a new business in %", true,"Global Entrepreneurship Monitor","https://gemconsortium.org/reports/latest-global-report", 1, false, true))}
 </figure>
 <a href="./images/entrepreneurial-activity-tea-live.png" download="entrepreneurial-activity-tea.png">⤓ Download image</a>
+
+<figure id="unicorns-per-million-figure">
+<h2>Unicorns per Million Population</h2>
+${display(line_oecd(df_ess_unicorns,"",false,"European Commission - Start-up and Scale-up Scoreboard, Dealroom","https://projects.research-and-innovation.ec.europa.eu/en/statistics/performance-indicators/european-startup-scaleup-scoreboard#/", 1, false, true))}
+</figure>
+<a href="./images/unicorns-per-million-live.png" download="unicorns-per-million.png">⤓ Download image</a>
+
+<figure id="exits-per-million-figure">
+<h2>Startup Exits per Million Population</h2>
+${display(line_oecd(df_ess_exits,"",false,"European Commission - Start-up and Scale-up Scoreboard, Dealroom","https://projects.research-and-innovation.ec.europa.eu/en/statistics/performance-indicators/european-startup-scaleup-scoreboard#/", 1, false, true))}
+</figure>
+<a href="./images/exits-per-million-live.png" download="exits-per-million.png">⤓ Download image</a>
 
 <figure id="unicorn-density-figure">
 <h2>Unicorn Company Density, 2025</h2>

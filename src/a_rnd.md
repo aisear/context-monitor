@@ -91,7 +91,8 @@ const df_gerd_type1 = df_gerd_type.objects();
 const domain1 = df_gerd_type
   .filter((d) => d.measure === "B")
   .orderby("measure_name", "share")
-  .array("country");
+  .array("iso3")
+  .map((iso3) => iso3_country.get(iso3));
 const order1 = df_gerd_type
   .groupby("measure_name")
   .count()
@@ -126,7 +127,8 @@ const df_gerd_type2 = df_gerd_type3.objects();
 const domain2 = df_gerd_type3
   .filter((d) => d.measure === "G_FB")
   .orderby("measure_name", "share")
-  .array("country");
+  .array("iso3")
+  .map((iso3) => iso3_country.get(iso3));
 const order2 = df_gerd_type3
   .groupby("measure_name")
   .count()
