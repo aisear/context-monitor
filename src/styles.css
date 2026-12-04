@@ -90,13 +90,13 @@
     font-style: normal;
   }
 
-  .observablehq-link {
+  li.observablehq-link {
     font-weight: 300 !important;
     font-style: normal !important;
     line-height: 1.2;
   }
 
-  .observablehq-link-active {
+  li.observablehq-link-active {
     font-weight: 500 !important;
     font-style: normal !important;
     line-height: 1.2;

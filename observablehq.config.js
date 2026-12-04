@@ -68,6 +68,11 @@ export default {
     },
   ],
 
+  // Global default stylesheet, so pages without their own `style:`
+  // frontmatter (e.g. src/data/DATA_SOURCES.md) still get the site's
+  // fonts, tokens, and header styling.
+  style: "styles.css",
+
   // Content to add to the head of the page, e.g. for a favicon:
   head() {
     return '<link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">'
