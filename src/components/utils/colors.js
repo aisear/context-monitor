@@ -79,3 +79,5 @@ export function colorLegend(y) {
     >${iso3_country.get(y)}</span
   >`;
 }
+
+export { palette } from "./palette.js";

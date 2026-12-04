@@ -1,7 +1,6 @@
 ---
 title: Innovation Ecosystem Monitor 2024
 style: styles.css
-header: <a href="https://www.innosuisse.admin.ch/en" class="logo" id="header-logo-container" aria-label="Open Homepage"><img src="/images/swiss-logo.svg" class="logo_flag" tabindex="0" alt="Logo with Swiss flag""></a><a href="https://www.innosuisse.admin.ch/en" class="no-underline">Innosuisse<br>Swiss Innovation Agency</a>
 ---
 
 ```js
