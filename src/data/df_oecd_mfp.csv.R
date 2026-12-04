@@ -16,13 +16,11 @@ df <-  df |>
     Price.base
   ) |>
   mutate(
-        country = case_when(
-      iso3 == "CHN" ~ "China",
-      iso3 == "KOR" ~ "South Korea",
-      TRUE ~ country),
-    var_axis = paste0(measure, ", ", Transformation),
-    year_date = as.Date(paste0(year, "-01-01")),
-    obs_value = as.numeric(obs_value)
+    country = case_when(
+      iso3 == "CHN" ~ "China", iso3 == "KOR" ~ "South Korea", TRUE ~ country),
+      var_axis = paste0(measure, ", ", Transformation),
+      year_date = as.Date(paste0(year, "-01-01")),
+      obs_value = as.numeric(obs_value)
   ) |>
   select(iso3, country, measure, var_axis, year, year_date, obs_value)
 

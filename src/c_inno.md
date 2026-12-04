@@ -17,14 +17,12 @@ import {
   colorLegend,
   countries,
 } from "./components/utils/colors.js";
+import { iso3_country } from "./components/utils/countries.js";
 
 const eurostat_pct_rd = await FileAttachment("data/eurostat_pct_rd.txt").tsv({
   typed: true,
 });
 const domain_x = undefined;
-const eurostat_pct_rd_filtered = eurostat_pct_rd.filter((d) =>
-  countries.includes(d.iso3)
-); //&& domain_x.includes(d.years)
 const ie = await FileAttachment("./data/innovationserhebung.csv").csv({
   typed: true,
 });
@@ -39,6 +37,60 @@ const df_oecd_mfp_plot = df_oecd_mfp
     zIndex: d.iso3 === "CHE" ? 1 : 0,
   }))
   .sort((a, b) => a.zIndex - b.zIndex); // only for selected countries
+const df_oecd_innostat_prd = await FileAttachment(
+  "./data/df_oecd_innostat_prd.csv",
+).csv({ typed: true });
+const df_oecd_innostat_prd_plot = df_oecd_innostat_prd
+  .filter((d) => countries.includes(d.iso3))
+  .map((d) => ({ ...d, country: iso3_country.get(d.iso3) ?? d.country }))
+  .sort((a, b) => a.year_date - b.year_date)
+  .map((d) => ({ ...d, zIndex: d.iso3 === "CHE" ? 1 : 0 }))
+  .sort((a, b) => a.zIndex - b.zIndex);
+
+// Fill in countries missing from the Eurostat CIS product-innovation
+// series (pct_inno) using OECD Innostat, which covers more countries.
+// Eurostat labels years as the two-year survey period ("2016-2018");
+// OECD reports a single year, which is the last year of that same
+// biennial round, so e.g. OECD's 2018 lines up with Eurostat's
+// "2016-2018". Countries already present in Eurostat are left exactly
+// as they are - only genuinely missing countries are added.
+const eurostat_pct_inno_period = {
+  2018: "2016–2018",
+  2020: "2018–2020",
+  2022: "2020–2022",
+};
+const eurostat_pct_inno_countries = new Set(
+  eurostat_pct_rd.filter((d) => d.measure === "pct_inno").map((d) => d.iso3),
+);
+const df_oecd_pct_inno_extra = df_oecd_innostat_prd_plot
+  .filter(
+    (d) =>
+      !eurostat_pct_inno_countries.has(d.iso3) &&
+      eurostat_pct_inno_period[d.year] !== undefined,
+  )
+  .map((d) => ({
+    iso3: d.iso3,
+    country: d.country,
+    measure: "pct_inno",
+    measure_name: "share of firms with product innovations",
+    measure_detail: "",
+    source: "Source: OECD Innostat Database",
+    years: eurostat_pct_inno_period[d.year],
+    obs_value: Math.round(d.obs_value * 10) / 10,
+  }));
+const eurostat_pct_rd_filtered = [
+  ...eurostat_pct_rd,
+  ...df_oecd_pct_inno_extra,
+].filter((d) => countries.includes(d.iso3));
+const df_oecd_innostat_inn = await FileAttachment(
+  "./data/df_oecd_innostat_inn.csv",
+).csv({ typed: true });
+const df_oecd_innostat_inn_plot = df_oecd_innostat_inn
+  .filter((d) => countries.includes(d.iso3))
+  .map((d) => ({ ...d, country: iso3_country.get(d.iso3) ?? d.country }))
+  .sort((a, b) => a.year_date - b.year_date)
+  .map((d) => ({ ...d, zIndex: d.iso3 === "CHE" ? 1 : 0 }))
+  .sort((a, b) => a.zIndex - b.zIndex);
 ```
 
 # Innovation Activities
@@ -93,13 +145,34 @@ ${colorLegend("CHE")} lost its top position in share of firms with R&D activitie
 display(line_cis(eurostat_pct_rd_filtered, "pct_rd", domain_x, color_scale));
 ```
 
+As an alternative comparison, the OECD's Innostat database covers more countries (46, vs. the Eurostat series above) but fewer years (2018-2023 only). Note that the OECD measure shown here is "Innovation active enterprises" - a broader definition than R&D activity alone - so the two series are not directly comparable.
+
+```js
+display(
+  line_oecd(
+    df_oecd_innostat_inn_plot,
+    "",
+    false,
+    "OECD Innostat Database",
+    "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_INNOSTAT@DF_ALL,/.INN.PT_ENT.BTE_G46_H_J_K_M71T73._T._T+NO+ACTIVE._Z._Z.?format=csvfilewithlabels",
+    1,
+    true,
+    true,
+  ),
+);
+```
+
 ### Share of firms with product innovations
 
 ${colorLegend("CHE")}'s share of firms with product innovations had, after a long decline, increased significantly as well in 2018–2020. However, the latest observation period seems to confirm the general downward trend. Among European innovation leaders, the range in the share of companies with product innovations narrowed from 25%–55% to 27%–38% in twenty years.
 
 ```js
 display(line_cis(eurostat_pct_rd_filtered, "pct_inno", domain_x, color_scale));
+```
 
+${colorLegend("USA")}, ${colorLegend("KOR")}, ${colorLegend("GBR")} and ${colorLegend("CHN")} are not covered by Eurostat's own survey; their lines above are filled in from the OECD's Innostat database, which asks the same "product innovative enterprises" question for the same three most recent survey rounds (ending 2018, 2020 and 2022).
+
+```js
 // <div class="note" label="Note"><details>
 //  <summary>Different results by company size and sector</summary>
 // <p>Both the proportion of R&D-active companies and the proportion of companies with product innovations have stabilised or increased compared to the last survey. When analysed by company size and sector, the indicators show more distinct patterns:
