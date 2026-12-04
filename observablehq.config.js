@@ -45,7 +45,15 @@ export default {
 
   // Some additional configuration options and their defaults:
   theme: "light", // try "light", "dark", "slate", etc.
-  // header: "", // what to show in the header (HTML)
+  header() {
+    return `<div class="im-header">
+  <a href="https://www.innosuisse.admin.ch" class="logo im-header-logo" id="header-logo-container" aria-label="Open Homepage">
+    <img src="/images/swiss-logo.svg" class="logo_flag" alt="Logo with Swiss flag">
+    <div class="im-header-sep" role="separator" aria-hidden="true"></div>
+    <span class="im-header-title">Innosuisse<br>Swiss Innovation Agency</span>
+  </a>
+</div>`;
+  },
   footer: ({ path }) =>
     `Authors: <a href="mailto:adrianriser@innosuisse.ch">Adrian Riser</a> and Adrian Berwert, Impact Analysis, Innosuisse • Last changes: 05.11.2025 • <a href="https://observablehq.com/framework/" target="_blank">Built with Observable.</a>`,
 

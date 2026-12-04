@@ -238,6 +238,42 @@ img.logo_flag {
   height: 50px;
 }
 
+/* Header content — markup generated in observablehq.config.js header() */
+.im-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+  height: 100%;
+  gap: 1rem;
+  width: 100%;
+}
+.im-header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+  flex-shrink: 0;
+}
+.im-header .logo_flag {
+  height: 32px;
+}
+.im-header-sep {
+  overflow: visible;
+  background-color: rgb(209 213 219);
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+  width: 1px;
+  height: 2.5rem;
+}
+.im-header-title {
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
 /* Form and select styling */
 form[class$="-inputs"] {
   display: flex;
